@@ -13,7 +13,7 @@ ProSelector scores protein edits using family alignments and assay measurements.
 
 ## Data availability
 
-The designated repository for the analysis code, model checkpoints and derived results is [lamm-mit/ProSelector](https://github.com/lamm-mit/ProSelector). Original assay and simulation data are credited in the manuscript’s Data availability statement.
+The designated repository for the analysis code, model checkpoints and derived results is [lamm-mit/ProSelector](https://github.com/lamm-mit/ProSelector). See [reproduction and provenance](docs/reproduction.md) for source data and the scope of the included artifacts.
 
 ## Install and verify
 
@@ -34,4 +34,4 @@ The replay uses saved selections and group records and runs on CPU. The TrpB exa
 
 IGPS homolog ranking selected 22 growth-positive substitutions in 30 slots across three orthologs. The assay-corrected rate model selected 20 and frozen ESM-2 selected 19. On TrpB, EditFlow exceeded matched AR by 1.4–1.7 percentage points among selected double mutants across the three seeds. Across ten available slots, group-weighted yield was 5.03–5.16 for EditFlow and 5.53 for direct pairwise ranking.
 
-Counts and precision use different denominators. The replay prints both for every TrpB seed. The experimental endpoints are archived growth measurements. See the supplement for data allocation, uncertainty and limitations.
+Counts and precision use different denominators. The replay prints both for every TrpB seed. The experimental endpoints are archived growth measurements.

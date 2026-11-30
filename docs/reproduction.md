@@ -2,7 +2,7 @@
 
 ## Frozen results
 
-Run `python scripts/check_results.py` from the checkout. For IGPS it checks all 24 top-ten panels against the published-run counts, including hits added to or displaced from raw profile selection. For TrpB it averages groups equally, verifies training-independent test and validation summary counts against the archive, and recomputes test double-mutant precision as the ratio of the group-averaged double hits to group-averaged double selections. Seeds are 43, 71 and 101. This is a replay of saved experimental records. The manuscript source archive contains its typesetting dependencies.
+Run `python scripts/check_results.py` from the checkout. For IGPS it checks all 24 top-ten panels against the published-run counts, including hits added to or displaced from raw profile selection. For TrpB it averages groups equally, verifies training-independent test and validation summary counts against the archive, and recomputes test double-mutant precision as the ratio of the group-averaged double hits to group-averaged double selections. Seeds are 43, 71 and 101. This is a replay of saved experimental records.
 
 ## IGPS
 
@@ -16,7 +16,7 @@ The scorer fits with training labels only. Test fitness is removed before scorin
 
 ## TrpB
 
-The [four-site growth landscape](https://doi.org/10.1073/pnas.2400439121) supplies the assay measurements; see the exact data citation in the accompanying paper. The frozen ESM-2 35M encoder is facebook/esm2_t12_35M_UR50D at revision 6fbf070e65b0b7291e7bbcd451118c216cff79d8. Each genotype has four final-layer site vectors plus the residue-mean vector, each of width 480. Positions are 183, 184, 227 and 228. Genotypes are encoded in base 20 using ACDEFGHIKLMNPQRSTVWY in that order. The included example uses the archived bfloat16 feature bits.
+The [four-site growth landscape](https://doi.org/10.1073/pnas.2400439121) supplies the assay measurements. The frozen ESM-2 35M encoder is facebook/esm2_t12_35M_UR50D at revision 6fbf070e65b0b7291e7bbcd451118c216cff79d8. Each genotype has four final-layer site vectors plus the residue-mean vector, each of width 480. Positions are 183, 184, 227 and 228. Genotypes are encoded in base 20 using ACDEFGHIKLMNPQRSTVWY in that order. The included example uses the archived bfloat16 feature bits.
 
 The matched models have 532,437 parameters each. The publication run used final epoch 10, after 44,460 updates on 2,276,329 pairs per epoch. The original intermediate-state draw, both losses, learning-rate schedule, optimizer update and final sampler are in src/proselector/trpb. The weights directory contains the final model tensors with experiment and export SHA-256 digests. The exports omit optimizer state. The complete 768 MB embedding cache, raw assays, per-attempt traces and GPU orchestration are external to this portable package. The CPU replay and the worked checkpoint example do not require them.
 
