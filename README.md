@@ -2,7 +2,7 @@
 
 ProSelector scores protein edits using family alignments and assay measurements. This repository accompanies *ProSelector: Protein Variant Selection with Homolog Profiles and Assay-Conditioned Edit Flows* by Fiona Y. Wang and Markus J. Buehler.
 
-[Manuscript](paper/main.pdf) · [Supplement](paper/supplement.pdf) · [Manuscript source](paper/manuscript_sources.zip) · [Reproduction and provenance](docs/reproduction.md)
+[Reproduction and provenance](docs/reproduction.md)
 
 | Component | Implementation | What it does |
 |---|---|---|
