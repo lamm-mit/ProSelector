@@ -1,0 +1,126 @@
+{
+  "StrictDynamic": {
+    "mean": 2.757812169204709,
+    "low_95": 2.0498002816369314,
+    "high_95": 3.6086356842217118,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "edit_set_nll",
+    "budget": 10,
+    "control": "peflow_no_msa_frozen",
+    "proposed": "peflow_true_msa"
+  },
+  "StrictProfile": {
+    "mean": 2.407862692056265,
+    "low_95": 1.8067313603276731,
+    "high_95": 3.083539877261712,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "no_msa",
+    "proposed": "true_msa"
+  },
+  "StrictContext": {
+    "mean": 1.0203572871474655,
+    "low_95": 0.4064468142117759,
+    "high_95": 1.6662229084332987,
+    "families": 15,
+    "positive_families": 11,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "residual_no_msa",
+    "proposed": "residual_true_msa"
+  },
+  "StrictShuffle": {
+    "mean": 5.829848723684175,
+    "low_95": 4.908508524216195,
+    "high_95": 6.853265383774439,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "within_family_shuffled",
+    "proposed": "true_msa"
+  },
+  "StrictBranch": {
+    "mean": 0.13562179659899762,
+    "low_95": 0.07896498178816348,
+    "high_95": 0.20639546512595458,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "same_family_wrong_branch",
+    "proposed": "true_msa"
+  },
+  "StrictResidual": {
+    "mean": 1.732091846227168,
+    "low_95": 1.331992481188209,
+    "high_95": 2.0626634079002177,
+    "families": 15,
+    "positive_families": 14,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "small_true_msa",
+    "proposed": "residual_true_msa"
+  },
+  "StrictContextShuffle": {
+    "mean": 4.503628321299801,
+    "low_95": 3.454657944885171,
+    "high_95": 5.637735970672271,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "residual_shuffled_msa",
+    "proposed": "residual_true_msa"
+  },
+  "StrictContextPosition": {
+    "mean": 3.8035393485783384,
+    "low_95": 3.0858512792217567,
+    "high_95": 4.4830092516385465,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "trajectory_joint_nll",
+    "budget": 10,
+    "control": "residual_position_shuffled",
+    "proposed": "residual_true_msa"
+  },
+  "StrictHybrid": {
+    "mean": 1.5160324120058202,
+    "low_95": 0.9056276896711749,
+    "high_95": 2.1659927966764574,
+    "families": 15,
+    "positive_families": 13,
+    "metric": "edit_set_nll",
+    "budget": 10,
+    "control": "raw_profile_hybrid",
+    "proposed": "peflow_true_msa"
+  },
+  "StrictPerEdit": {
+    "mean": 0.28556519866146907,
+    "low_95": 0.211328948722588,
+    "high_95": 0.37522376737348145,
+    "families": 15,
+    "positive_families": 15,
+    "metric": "per_edit_nll",
+    "budget": 10,
+    "control": "peflow_no_msa_frozen",
+    "proposed": "peflow_true_msa"
+  },
+  "LegacyDose": {
+    "mean": 5.919022411650108,
+    "low_95": 4.995390511680446,
+    "high_95": 6.931029411520338,
+    "families": 15,
+    "positive_families": 15
+  },
+  "StrictDose": {
+    "mean": 5.829848723684174,
+    "low_95": 4.908508524216199,
+    "high_95": 6.853265383774438,
+    "families": 15,
+    "positive_families": 15
+  }
+}

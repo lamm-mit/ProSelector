@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying ProSelector manuscript."
+title: "ProSelector: Protein Variant Selection with Homolog Profiles and Assay-Conditioned Edit Flows"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Fiona Y.
+    orcid: "https://orcid.org/0000-0002-4847-6986"
+  - family-names: Buehler
+    given-names: Markus J.
+    orcid: "https://orcid.org/0000-0002-4173-9659"

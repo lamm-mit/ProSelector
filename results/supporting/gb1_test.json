@@ -1,0 +1,1911 @@
+{
+  "role": "test",
+  "summaries": [
+    {
+      "role": "test",
+      "model": "additive",
+      "success_pp": 45.78056685084756,
+      "large_loss_pp": 20.071085890443374,
+      "mean_effect": -0.18657667967140093,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8105,
+      "descriptive_intervals": {
+        "success_pp": [
+          42.53965828392926,
+          49.08477364108387
+        ],
+        "large_loss_pp": [
+          17.104385916557483,
+          23.091851347274492
+        ],
+        "mean_effect": [
+          -0.28796662559290037,
+          -0.09188845065454354
+        ]
+      },
+      "auc_up": 0.8031243451939254,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "B43_epoch3",
+      "success_pp": 45.621822941340085,
+      "large_loss_pp": 26.42466250395869,
+      "mean_effect": -0.3643102172764362,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8106,
+      "descriptive_intervals": {
+        "success_pp": [
+          42.69737357089373,
+          48.83531297177191
+        ],
+        "large_loss_pp": [
+          23.236103853425522,
+          29.59733850404774
+        ],
+        "mean_effect": [
+          -0.47202581284473477,
+          -0.25517474326785156
+        ]
+      },
+      "auc_up": 0.8133977179106706,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "B71_epoch3",
+      "success_pp": 46.01528482134731,
+      "large_loss_pp": 27.114249357885598,
+      "mean_effect": -0.3510537354949867,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8109,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.04197659333005,
+          49.13837620182095
+        ],
+        "large_loss_pp": [
+          23.91570158228162,
+          30.28943005573748
+        ],
+        "mean_effect": [
+          -0.45836352727034924,
+          -0.2450485648288082
+        ]
+      },
+      "auc_up": 0.8104212456162343,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "B101_epoch3",
+      "success_pp": 46.27392953898598,
+      "large_loss_pp": 26.0354051344399,
+      "mean_effect": -0.3287731850096242,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8104,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.31038990264356,
+          49.34569791803079
+        ],
+        "large_loss_pp": [
+          22.799343272255214,
+          29.158094094729623
+        ],
+        "mean_effect": [
+          -0.43073139547113865,
+          -0.22661703628755325
+        ]
+      },
+      "auc_up": 0.8106868663679534,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "flow43",
+      "success_pp": 46.87794285619467,
+      "large_loss_pp": 25.704159778100482,
+      "mean_effect": -0.3442849743640226,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8105,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.98717760450101,
+          49.9118103332248
+        ],
+        "large_loss_pp": [
+          22.540970916326454,
+          28.794449883278894
+        ],
+        "mean_effect": [
+          -0.44652750249206186,
+          -0.2407260478378356
+        ]
+      },
+      "auc_up": 0.812706780526813,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "categorical43",
+      "success_pp": 46.17314308996653,
+      "large_loss_pp": 25.848506720525286,
+      "mean_effect": -0.34029851595023475,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8109,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.162110260515746,
+          49.2474488425521
+        ],
+        "large_loss_pp": [
+          22.65915511163236,
+          28.87632699486821
+        ],
+        "mean_effect": [
+          -0.4444979087496264,
+          -0.2352018232345108
+        ]
+      },
+      "auc_up": 0.8097682559014193,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "flow71",
+      "success_pp": 46.408076766014204,
+      "large_loss_pp": 24.99298541356254,
+      "mean_effect": -0.32289695649729927,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8109,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.49880744243172,
+          49.47286085369838
+        ],
+        "large_loss_pp": [
+          21.88348362750556,
+          28.081493008062505
+        ],
+        "mean_effect": [
+          -0.4261561160049148,
+          -0.22081863994526313
+        ]
+      },
+      "auc_up": 0.8140548993262232,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "categorical71",
+      "success_pp": 46.640623945147134,
+      "large_loss_pp": 25.51908276520065,
+      "mean_effect": -0.3358417192018427,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8106,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.73439554045632,
+          49.73545861718378
+        ],
+        "large_loss_pp": [
+          22.436944810690093,
+          28.53347911249329
+        ],
+        "mean_effect": [
+          -0.44222849750317783,
+          -0.2306975303841191
+        ]
+      },
+      "auc_up": 0.8074103890085689,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "flow101",
+      "success_pp": 46.91360675912038,
+      "large_loss_pp": 24.673916333326087,
+      "mean_effect": -0.3258938697597041,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8108,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.92435464754298,
+          49.93090129733575
+        ],
+        "large_loss_pp": [
+          21.60465703896648,
+          27.663274720935313
+        ],
+        "mean_effect": [
+          -0.4307436874495323,
+          -0.22026018067795267
+        ]
+      },
+      "auc_up": 0.8138556333329924,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    },
+    {
+      "role": "test",
+      "model": "categorical101",
+      "success_pp": 46.73596946768169,
+      "large_loss_pp": 25.417644799586444,
+      "mean_effect": -0.3360253365930677,
+      "panels": 8331,
+      "groups": 223,
+      "distinct_selected_endpoints": 8105,
+      "descriptive_intervals": {
+        "success_pp": [
+          43.83073222694981,
+          49.72396565439384
+        ],
+        "large_loss_pp": [
+          22.235971500332457,
+          28.465718032421414
+        ],
+        "mean_effect": [
+          -0.4384029917693032,
+          -0.23020428458490444
+        ]
+      },
+      "auc_up": 0.8055632454113354,
+      "mixed_panels": 3061,
+      "mixed_groups": 217,
+      "interval_is_independent_protein_evidence": false
+    }
+  ],
+  "contrasts": [
+    {
+      "role": "test",
+      "model": "flow43",
+      "comparator": "additive",
+      "success_gain_pp": 1.0973760053471002,
+      "large_loss_difference_pp": 5.633073887657111,
+      "mean_effect_difference": -0.15770829469262174,
+      "corrected_pp": 5.710912723799895,
+      "broken_pp": 4.613536718452794,
+      "introduced_large_loss_pp": 8.029601685498962,
+      "prevented_large_loss_pp": 2.3965277978418515,
+      "corrected_effect_contribution": 0.0514018147125999,
+      "corrected_loss_contribution_pp": -0.8168777699105761,
+      "broken_effect_contribution": -0.024918188332511835,
+      "broken_loss_contribution_pp": 0.3428788713188053,
+      "both_successful_effect_contribution": -0.009939053026361588,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.17425286804634815,
+      "both_unsuccessful_loss_contribution_pp": 6.1070727862488825,
+      "both_successful_pp": 41.16703013239478,
+      "both_unsuccessful_pp": 48.508520425352536,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 480,
+        "broken": 387,
+        "both_successful": 3432,
+        "both_unsuccessful": 4032
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.2658282789436561,
+          2.4185936875361445
+        ],
+        "large_loss_difference_pp": [
+          3.8927778834361595,
+          7.512670317634287
+        ],
+        "mean_effect_difference": [
+          -0.1996016596374583,
+          -0.11655707298542252
+        ],
+        "corrected_pp": [
+          4.720832042457711,
+          6.781269524689274
+        ],
+        "broken_pp": [
+          3.7331016585691823,
+          5.6081657921350985
+        ],
+        "introduced_large_loss_pp": [
+          6.358095490634556,
+          9.785819229104442
+        ],
+        "prevented_large_loss_pp": [
+          1.8534511583318312,
+          3.0177089075045997
+        ],
+        "corrected_effect_contribution": [
+          0.04024802132789354,
+          0.06355875852170743
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.111258621141793,
+          -0.5454101434453101
+        ],
+        "broken_effect_contribution": [
+          -0.031632108162401786,
+          -0.019033512827957618
+        ],
+        "broken_loss_contribution_pp": [
+          0.21216859413106762,
+          0.49630569323158436
+        ],
+        "both_successful_effect_contribution": [
+          -0.018493111429158673,
+          -0.0020360690307104105
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.21230293364482788,
+          -0.13600163675223093
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          4.4405928648354,
+          7.870813083173295
+        ],
+        "both_successful_pp": [
+          37.91516831939397,
+          44.62913557773744
+        ],
+        "both_unsuccessful_pp": [
+          45.496022741394356,
+          51.39573217336119
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow43",
+      "comparator": "B43_epoch3",
+      "success_gain_pp": 1.2561199148545914,
+      "large_loss_difference_pp": -0.7205027258582077,
+      "mean_effect_difference": 0.020025242912413508,
+      "corrected_pp": 3.9677907338242067,
+      "broken_pp": 2.7116708189696155,
+      "introduced_large_loss_pp": 1.4755831027922823,
+      "prevented_large_loss_pp": 2.19608582865049,
+      "corrected_effect_contribution": 0.029118144053857473,
+      "corrected_loss_contribution_pp": -0.42846278626311673,
+      "broken_effect_contribution": -0.017132019636837706,
+      "broken_loss_contribution_pp": 0.2966871588537862,
+      "both_successful_effect_contribution": 0.00341653486609218,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.004622583629301558,
+      "both_unsuccessful_loss_contribution_pp": -0.5887270984488772,
+      "both_successful_pp": 42.91015212237047,
+      "both_unsuccessful_pp": 50.41038632483572,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 331,
+        "broken": 228,
+        "both_successful": 3581,
+        "both_unsuccessful": 4191
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          0.22872609347327857,
+          2.272737316811578
+        ],
+        "large_loss_difference_pp": [
+          -1.5054148820882531,
+          0.056713419212811304
+        ],
+        "mean_effect_difference": [
+          0.005601950245690637,
+          0.03595353695421316
+        ],
+        "corrected_pp": [
+          3.110031876848024,
+          4.864937454097941
+        ],
+        "broken_pp": [
+          2.052798314009076,
+          3.487662061063053
+        ],
+        "introduced_large_loss_pp": [
+          0.9778317114980128,
+          2.0673755867636117
+        ],
+        "prevented_large_loss_pp": [
+          1.5447710353078334,
+          2.9162422307214686
+        ],
+        "corrected_effect_contribution": [
+          0.021958930916361395,
+          0.037185769767261234
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.6218662313481761,
+          -0.26163924384953424
+        ],
+        "broken_effect_contribution": [
+          -0.02344440404743245,
+          -0.011589826119138476
+        ],
+        "broken_loss_contribution_pp": [
+          0.16622273171718538,
+          0.4402635887176837
+        ],
+        "both_successful_effect_contribution": [
+          -0.002176858657835057,
+          0.008500465034801535
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.0039424146898505005,
+          0.013512653418962135
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.3200876608779166,
+          0.14558350825036787
+        ],
+        "both_successful_pp": [
+          39.960568083310335,
+          46.09572150960364
+        ],
+        "both_unsuccessful_pp": [
+          47.37853854887703,
+          53.31532096545533
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": true,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow43",
+      "comparator": "categorical43",
+      "success_gain_pp": 0.7047997662281491,
+      "large_loss_difference_pp": -0.14434694242479992,
+      "mean_effect_difference": -0.0039864584137878755,
+      "corrected_pp": 2.9120297549072762,
+      "broken_pp": 2.2072299886791273,
+      "introduced_large_loss_pp": 1.2161292632092588,
+      "prevented_large_loss_pp": 1.3604762056340585,
+      "corrected_effect_contribution": 0.0162521024422455,
+      "corrected_loss_contribution_pp": -0.19175418042541006,
+      "broken_effect_contribution": -0.011982335512710107,
+      "broken_loss_contribution_pp": 0.14226522959116777,
+      "both_successful_effect_contribution": -0.006171384629765796,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.0020848407135574706,
+      "both_unsuccessful_loss_contribution_pp": -0.09485799159055767,
+      "both_successful_pp": 43.9659131012874,
+      "both_unsuccessful_pp": 50.9148271551262,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 240,
+        "broken": 186,
+        "both_successful": 3672,
+        "both_unsuccessful": 4233
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.22496602828396278,
+          1.64582915096033
+        ],
+        "large_loss_difference_pp": [
+          -0.8263795877573835,
+          0.5160828185256711
+        ],
+        "mean_effect_difference": [
+          -0.01616963781657591,
+          0.008584110889334199
+        ],
+        "corrected_pp": [
+          2.134310018978217,
+          3.737574527351909
+        ],
+        "broken_pp": [
+          1.6470372012323864,
+          2.8269323219169804
+        ],
+        "introduced_large_loss_pp": [
+          0.788486505706306,
+          1.7092389676620066
+        ],
+        "prevented_large_loss_pp": [
+          0.8641503082706883,
+          1.909476525257365
+        ],
+        "corrected_effect_contribution": [
+          0.012068609525839099,
+          0.020885472960505504
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.31501497957716984,
+          -0.08489135819794304
+        ],
+        "broken_effect_contribution": [
+          -0.016072558928118815,
+          -0.008323426651979673
+        ],
+        "broken_loss_contribution_pp": [
+          0.060298822542155094,
+          0.225526446909501
+        ],
+        "both_successful_effect_contribution": [
+          -0.012316514372152572,
+          -0.0007512194387793046
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.010373637154519555,
+          0.006116655178445792
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -0.7395833737220542,
+          0.5278826503480807
+        ],
+        "both_successful_pp": [
+          41.00329269547575,
+          47.04249021361942
+        ],
+        "both_unsuccessful_pp": [
+          47.96345280896854,
+          53.89065602049172
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical43",
+      "comparator": "additive",
+      "success_gain_pp": 0.392576239118951,
+      "large_loss_difference_pp": 5.777420830081912,
+      "mean_effect_difference": -0.15372183627883387,
+      "corrected_pp": 5.541840979173513,
+      "broken_pp": 5.1492647400545595,
+      "introduced_large_loss_pp": 8.027336008557114,
+      "prevented_large_loss_pp": 2.249915178475203,
+      "corrected_effect_contribution": 0.0487153523152705,
+      "corrected_loss_contribution_pp": -0.8031101670469147,
+      "broken_effect_contribution": -0.02607326375153345,
+      "broken_loss_contribution_pp": 0.34319781192568544,
+      "both_successful_effect_contribution": -0.0035062070238210718,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.17285771781874984,
+      "both_unsuccessful_loss_contribution_pp": 6.237333185203141,
+      "both_successful_pp": 40.63130211079301,
+      "both_unsuccessful_pp": 48.67759216997892,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 466,
+        "broken": 427,
+        "both_successful": 3392,
+        "both_unsuccessful": 4046
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.9812079650946637,
+          1.7490736983721142
+        ],
+        "large_loss_difference_pp": [
+          4.012310260193059,
+          7.630301126419006
+        ],
+        "mean_effect_difference": [
+          -0.19248792036931178,
+          -0.11400171181617264
+        ],
+        "corrected_pp": [
+          4.566034482737961,
+          6.561864737538777
+        ],
+        "broken_pp": [
+          4.127593180702002,
+          6.272845675468228
+        ],
+        "introduced_large_loss_pp": [
+          6.330250704432895,
+          9.872418469024302
+        ],
+        "prevented_large_loss_pp": [
+          1.7249246080688974,
+          2.811417373828869
+        ],
+        "corrected_effect_contribution": [
+          0.038163181074277415,
+          0.06001930173567641
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.1092754307292896,
+          -0.5316917105918759
+        ],
+        "broken_effect_contribution": [
+          -0.03264575935397874,
+          -0.020211744612800592
+        ],
+        "broken_loss_contribution_pp": [
+          0.2003593751882636,
+          0.5093663110833281
+        ],
+        "both_successful_effect_contribution": [
+          -0.009950444079894507,
+          0.00281826222084214
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.20853335867971382,
+          -0.13657381835349136
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          4.571423462720717,
+          8.047249389481124
+        ],
+        "both_successful_pp": [
+          37.35529292642921,
+          44.01414957760708
+        ],
+        "both_unsuccessful_pp": [
+          45.62170001687286,
+          51.66461518255693
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical43",
+      "comparator": "B43_epoch3",
+      "success_gain_pp": 0.5513201486264421,
+      "large_loss_difference_pp": -0.5761557834334078,
+      "mean_effect_difference": 0.02401170132620139,
+      "corrected_pp": 4.4417579282008885,
+      "broken_pp": 3.8904377795744467,
+      "introduced_large_loss_pp": 1.5556128316006284,
+      "prevented_large_loss_pp": 2.1317686150340363,
+      "corrected_effect_contribution": 0.028303162749810297,
+      "corrected_loss_contribution_pp": -0.4028943809448884,
+      "broken_effect_contribution": -0.0209383213601669,
+      "broken_loss_contribution_pp": 0.33240850682436707,
+      "both_successful_effect_contribution": 0.009549393853190537,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.007097466083367446,
+      "both_unsuccessful_loss_contribution_pp": -0.5056699093128866,
+      "both_successful_pp": 41.73138516176563,
+      "both_unsuccessful_pp": 49.93641913045902,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 373,
+        "broken": 324,
+        "both_successful": 3485,
+        "both_unsuccessful": 4149
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.602532893035677,
+          1.6511324534379905
+        ],
+        "large_loss_difference_pp": [
+          -1.2142239502534486,
+          0.019810732618246937
+        ],
+        "mean_effect_difference": [
+          0.009806399620863205,
+          0.03921175296756691
+        ],
+        "corrected_pp": [
+          3.4876949564662194,
+          5.505111110330889
+        ],
+        "broken_pp": [
+          3.020255259811553,
+          4.881114799725492
+        ],
+        "introduced_large_loss_pp": [
+          1.0996787686267788,
+          2.0425909190788185
+        ],
+        "prevented_large_loss_pp": [
+          1.594878248674376,
+          2.7362285924071816
+        ],
+        "corrected_effect_contribution": [
+          0.02130898407177249,
+          0.03641106140457915
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.5940538004203336,
+          -0.23803014636741343
+        ],
+        "broken_effect_contribution": [
+          -0.027201436119391055,
+          -0.015548247579092801
+        ],
+        "broken_loss_contribution_pp": [
+          0.18912380636477877,
+          0.49766374739822944
+        ],
+        "both_successful_effect_contribution": [
+          0.004533619810735959,
+          0.015024952863297506
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.0008279109614621062,
+          0.015406178694492479
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.0543992238778368,
+          0.015658368248991354
+        ],
+        "both_successful_pp": [
+          38.766939367250984,
+          44.823946771401346
+        ],
+        "both_unsuccessful_pp": [
+          46.78778159075589,
+          52.93838668969214
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": true,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow71",
+      "comparator": "additive",
+      "success_gain_pp": 0.6275099151666228,
+      "large_loss_difference_pp": 4.92189952311917,
+      "mean_effect_difference": -0.13632027682589828,
+      "corrected_pp": 6.188961524112991,
+      "broken_pp": 5.561451608946369,
+      "introduced_large_loss_pp": 7.4289834515924005,
+      "prevented_large_loss_pp": 2.5070839284732305,
+      "corrected_effect_contribution": 0.056092812617522594,
+      "corrected_loss_contribution_pp": -0.8765373823197756,
+      "broken_effect_contribution": -0.026299903407603468,
+      "broken_loss_contribution_pp": 0.2973427589901511,
+      "both_successful_effect_contribution": -0.0013968467500233496,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.16471633928579407,
+      "both_unsuccessful_loss_contribution_pp": 5.501094146448795,
+      "both_successful_pp": 40.21911524190121,
+      "both_unsuccessful_pp": 48.03047162503943,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 520,
+        "broken": 458,
+        "both_successful": 3361,
+        "both_unsuccessful": 3992
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.926811889861929,
+          2.104797265905769
+        ],
+        "large_loss_difference_pp": [
+          3.2005183241607966,
+          6.910397942455782
+        ],
+        "mean_effect_difference": [
+          -0.17775787209012045,
+          -0.09467045364599949
+        ],
+        "corrected_pp": [
+          5.164504107060885,
+          7.262503404638864
+        ],
+        "broken_pp": [
+          4.507119126591844,
+          6.79954960836446
+        ],
+        "introduced_large_loss_pp": [
+          5.762331496842944,
+          9.278282016623516
+        ],
+        "prevented_large_loss_pp": [
+          1.9322915119052784,
+          3.1635455843539555
+        ],
+        "corrected_effect_contribution": [
+          0.04379683244384704,
+          0.06910429648992196
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.1748518343691814,
+          -0.6018409251829125
+        ],
+        "broken_effect_contribution": [
+          -0.03196609647568806,
+          -0.02115877442433259
+        ],
+        "broken_loss_contribution_pp": [
+          0.1665224346366664,
+          0.44974169354627225
+        ],
+        "both_successful_effect_contribution": [
+          -0.008100521994330414,
+          0.0053273692243729085
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.20209023394405323,
+          -0.1271524638172718
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          3.8631200082928707,
+          7.306410743162347
+        ],
+        "both_successful_pp": [
+          36.92810400060127,
+          43.540382479933754
+        ],
+        "both_unsuccessful_pp": [
+          44.90481546820874,
+          51.08049047691215
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow71",
+      "comparator": "B71_epoch3",
+      "success_gain_pp": 0.39279194466688405,
+      "large_loss_difference_pp": -2.121263944323059,
+      "mean_effect_difference": 0.028156778997687485,
+      "corrected_pp": 3.1514869192748938,
+      "broken_pp": 2.7586949746080096,
+      "introduced_large_loss_pp": 0.8048174373543323,
+      "prevented_large_loss_pp": 2.9260813816773914,
+      "corrected_effect_contribution": 0.028092388663229766,
+      "corrected_loss_contribution_pp": -0.47366223906228627,
+      "broken_effect_contribution": -0.017321828167776568,
+      "broken_loss_contribution_pp": 0.1776676369548685,
+      "both_successful_effect_contribution": 0.0051836420911463696,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.012202576411087922,
+      "both_unsuccessful_loss_contribution_pp": -1.8252693422156416,
+      "both_successful_pp": 43.256589846739296,
+      "both_unsuccessful_pp": 50.83322825937779,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 265,
+        "broken": 224,
+        "both_successful": 3616,
+        "both_unsuccessful": 4226
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.5287750285216584,
+          1.3475827933633118
+        ],
+        "large_loss_difference_pp": [
+          -3.068172516339662,
+          -1.2594839165235294
+        ],
+        "mean_effect_difference": [
+          0.012173700477079299,
+          0.04358258575156492
+        ],
+        "corrected_pp": [
+          2.4901357775130863,
+          3.8712134610279847
+        ],
+        "broken_pp": [
+          2.077224730298493,
+          3.4842193689515617
+        ],
+        "introduced_large_loss_pp": [
+          0.543492513046443,
+          1.09909590969303
+        ],
+        "prevented_large_loss_pp": [
+          2.073223391639846,
+          3.8745986136371036
+        ],
+        "corrected_effect_contribution": [
+          0.021149628703804376,
+          0.03559406519361356
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.6870848899406841,
+          -0.2956499690627613
+        ],
+        "broken_effect_contribution": [
+          -0.022440109060153385,
+          -0.012655008419445713
+        ],
+        "broken_loss_contribution_pp": [
+          0.0832612173183332,
+          0.27340164686754254
+        ],
+        "both_successful_effect_contribution": [
+          0.0007612954689239467,
+          0.010243542823280015
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          0.0010176961682557407,
+          0.021913520517286435
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -2.728215146842757,
+          -1.0008898755618831
+        ],
+        "both_successful_pp": [
+          40.1660177830629,
+          46.42015667872439
+        ],
+        "both_unsuccessful_pp": [
+          47.68771470690421,
+          53.758155373948306
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": true,
+        "no_worse_mean_effect": true,
+        "all_pass": true,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow71",
+      "comparator": "categorical71",
+      "success_gain_pp": -0.23254717913292924,
+      "large_loss_difference_pp": -0.5260973516381061,
+      "mean_effect_difference": 0.012944762704543507,
+      "corrected_pp": 1.8117801162824694,
+      "broken_pp": 2.0443272954153984,
+      "introduced_large_loss_pp": 0.85916866900915,
+      "prevented_large_loss_pp": 1.3852660206472558,
+      "corrected_effect_contribution": 0.009384957782461633,
+      "corrected_loss_contribution_pp": -0.11866362468203394,
+      "broken_effect_contribution": -0.010289677320281687,
+      "broken_loss_contribution_pp": 0.0964503494734374,
+      "both_successful_effect_contribution": 0.004803409960880344,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.009046072281483216,
+      "both_unsuccessful_loss_contribution_pp": -0.5038840764295096,
+      "both_successful_pp": 44.596296649731734,
+      "both_unsuccessful_pp": 51.54759593857041,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 152,
+        "broken": 165,
+        "both_successful": 3729,
+        "both_unsuccessful": 4285
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.8580277788513361,
+          0.4095572095440198
+        ],
+        "large_loss_difference_pp": [
+          -1.0675546021368103,
+          -0.063501012943903
+        ],
+        "mean_effect_difference": [
+          0.002174387519581609,
+          0.023810219202246838
+        ],
+        "corrected_pp": [
+          1.3377839678461654,
+          2.3579585745466844
+        ],
+        "broken_pp": [
+          1.514322607353279,
+          2.6104454646062027
+        ],
+        "introduced_large_loss_pp": [
+          0.5681457881266294,
+          1.1818094820166893
+        ],
+        "prevented_large_loss_pp": [
+          0.9483994076386985,
+          1.8864236239182435
+        ],
+        "corrected_effect_contribution": [
+          0.006411059413451131,
+          0.013145521500967098
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.2130700443185693,
+          -0.047203209818267644
+        ],
+        "broken_effect_contribution": [
+          -0.013718806821941005,
+          -0.007231549381771305
+        ],
+        "broken_loss_contribution_pp": [
+          0.03605800750006557,
+          0.16856636447356851
+        ],
+        "both_successful_effect_contribution": [
+          0.0013436047816009697,
+          0.008293593084581323
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.00044780350995520646,
+          0.018429804105006796
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.0370058180759858,
+          -0.06023503442077956
+        ],
+        "both_successful_pp": [
+          41.707524584286666,
+          47.63960444766312
+        ],
+        "both_unsuccessful_pp": [
+          48.46441863524043,
+          54.512287622408174
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": true,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical71",
+      "comparator": "additive",
+      "success_gain_pp": 0.8600570942995525,
+      "large_loss_difference_pp": 5.447996874757277,
+      "mean_effect_difference": -0.1492650395304418,
+      "corrected_pp": 5.940653058081456,
+      "broken_pp": 5.080595963781903,
+      "introduced_large_loss_pp": 7.922100676815792,
+      "prevented_large_loss_pp": 2.4741038020585147,
+      "corrected_effect_contribution": 0.056489878185273804,
+      "corrected_loss_contribution_pp": -0.9230849920016785,
+      "broken_effect_contribution": -0.025587643748162976,
+      "broken_loss_contribution_pp": 0.332089566217487,
+      "both_successful_effect_contribution": -0.005781153410298669,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.17438612055725397,
+      "both_unsuccessful_loss_contribution_pp": 6.0389923005414685,
+      "both_successful_pp": 40.69997088706567,
+      "both_unsuccessful_pp": 48.27878009107097,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 499,
+        "broken": 424,
+        "both_successful": 3395,
+        "both_unsuccessful": 4013
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.7905694138227227,
+          2.373673459644474
+        ],
+        "large_loss_difference_pp": [
+          3.705433237812558,
+          7.38104737773599
+        ],
+        "mean_effect_difference": [
+          -0.19267184111304464,
+          -0.10607601019890232
+        ],
+        "corrected_pp": [
+          4.8895900774679655,
+          7.048334923919323
+        ],
+        "broken_pp": [
+          4.016687198877711,
+          6.3236234843538845
+        ],
+        "introduced_large_loss_pp": [
+          6.222294259786323,
+          9.776095917000962
+        ],
+        "prevented_large_loss_pp": [
+          1.903648328546633,
+          3.1223030496934094
+        ],
+        "corrected_effect_contribution": [
+          0.04398013709410578,
+          0.06963614743480534
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.2503114100647734,
+          -0.6260817402250023
+        ],
+        "broken_effect_contribution": [
+          -0.03183153218617556,
+          -0.02009030499022163
+        ],
+        "broken_loss_contribution_pp": [
+          0.18881283927307066,
+          0.485801105903773
+        ],
+        "both_successful_effect_contribution": [
+          -0.013257601978618326,
+          0.0012665004361229984
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.21424374078124564,
+          -0.1354476756813376
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          4.3953910813092545,
+          7.840687976419765
+        ],
+        "both_successful_pp": [
+          37.48784032961715,
+          44.04426820578651
+        ],
+        "both_unsuccessful_pp": [
+          45.2551385724274,
+          51.20101096679059
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical71",
+      "comparator": "B71_epoch3",
+      "success_gain_pp": 0.6253391237998133,
+      "large_loss_difference_pp": -1.5951665926849534,
+      "mean_effect_difference": 0.015212016293143981,
+      "corrected_pp": 3.1504200502885067,
+      "broken_pp": 2.525080926488693,
+      "introduced_large_loss_pp": 1.1967016371492347,
+      "prevented_large_loss_pp": 2.7918682298341877,
+      "corrected_effect_contribution": 0.028265802869798143,
+      "corrected_loss_contribution_pp": -0.5244664290413226,
+      "broken_effect_contribution": -0.015681900053280996,
+      "broken_loss_contribution_pp": 0.18946843940943542,
+      "both_successful_effect_contribution": -1.0350769269495914e-05,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.0026384642458963333,
+      "both_unsuccessful_loss_contribution_pp": -1.2601686030530663,
+      "both_successful_pp": 43.49020389485862,
+      "both_unsuccessful_pp": 50.83429512836418,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 265,
+        "broken": 211,
+        "both_successful": 3629,
+        "both_unsuccessful": 4226
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.24837402055453983,
+          1.4724598386511036
+        ],
+        "large_loss_difference_pp": [
+          -2.4920959859990504,
+          -0.7675455207981178
+        ],
+        "mean_effect_difference": [
+          -0.0015946918814790264,
+          0.03187951729325898
+        ],
+        "corrected_pp": [
+          2.4912474101375017,
+          3.8675563285405783
+        ],
+        "broken_pp": [
+          1.9145432935191233,
+          3.2221933716470677
+        ],
+        "introduced_large_loss_pp": [
+          0.7725871601098938,
+          1.702159701108041
+        ],
+        "prevented_large_loss_pp": [
+          2.0162929623420367,
+          3.656846106247999
+        ],
+        "corrected_effect_contribution": [
+          0.021179478352740436,
+          0.036220903620546384
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.7703895707338764,
+          -0.32222264643407533
+        ],
+        "broken_effect_contribution": [
+          -0.020289875325253035,
+          -0.011553699817252206
+        ],
+        "broken_loss_contribution_pp": [
+          0.09440641963653529,
+          0.29633126163690243
+        ],
+        "both_successful_effect_contribution": [
+          -0.004322805757355233,
+          0.004483249393003801
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.009584930469302522,
+          0.01464602990912202
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -2.108248011379259,
+          -0.4861190553118898
+        ],
+        "both_successful_pp": [
+          40.499889754985375,
+          46.710342938713644
+        ],
+        "both_unsuccessful_pp": [
+          47.78864697362974,
+          53.72018140771437
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": true,
+        "no_worse_mean_effect": true,
+        "all_pass": true,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow101",
+      "comparator": "additive",
+      "success_gain_pp": 1.1330399082728004,
+      "large_loss_difference_pp": 4.602830442882714,
+      "mean_effect_difference": -0.1393171900883031,
+      "corrected_pp": 5.491542992011554,
+      "broken_pp": 4.3585030837387535,
+      "introduced_large_loss_pp": 6.924747460981132,
+      "prevented_large_loss_pp": 2.321917018098417,
+      "corrected_effect_contribution": 0.04942138526124293,
+      "corrected_loss_contribution_pp": -0.7808968918383182,
+      "broken_effect_contribution": -0.023010565484707104,
+      "broken_loss_contribution_pp": 0.3313970094711185,
+      "both_successful_effect_contribution": -0.0033604030941761353,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.1623676067706628,
+      "both_unsuccessful_loss_contribution_pp": 5.052330325249914,
+      "both_successful_pp": 41.422063767108824,
+      "both_unsuccessful_pp": 48.72789015714087,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 462,
+        "broken": 363,
+        "both_successful": 3456,
+        "both_unsuccessful": 4050
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.334006624101586,
+          2.570994602628561
+        ],
+        "large_loss_difference_pp": [
+          2.9728718992689487,
+          6.297580753062877
+        ],
+        "mean_effect_difference": [
+          -0.18230133789247768,
+          -0.0966772712609786
+        ],
+        "corrected_pp": [
+          4.456251137510165,
+          6.618172969661173
+        ],
+        "broken_pp": [
+          3.382584590032288,
+          5.446578626134781
+        ],
+        "introduced_large_loss_pp": [
+          5.322603103994756,
+          8.549484684333583
+        ],
+        "prevented_large_loss_pp": [
+          1.7379188841898303,
+          2.9866327269712536
+        ],
+        "corrected_effect_contribution": [
+          0.03776078418853159,
+          0.06220472496814766
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.073889413368998,
+          -0.5101012555128261
+        ],
+        "broken_effect_contribution": [
+          -0.03089410768216214,
+          -0.016920270899469552
+        ],
+        "broken_loss_contribution_pp": [
+          0.16586683450030157,
+          0.532674224850293
+        ],
+        "both_successful_effect_contribution": [
+          -0.010111133395700732,
+          0.0031399415959497147
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.20178451578454693,
+          -0.12288148545065553
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          3.4654789407805544,
+          6.713842666864412
+        ],
+        "both_successful_pp": [
+          38.21529748095914,
+          44.73425554254154
+        ],
+        "both_unsuccessful_pp": [
+          45.61271545979091,
+          51.69371171525249
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow101",
+      "comparator": "B101_epoch3",
+      "success_gain_pp": 0.6396772201343971,
+      "large_loss_difference_pp": -1.361488801113813,
+      "mean_effect_difference": 0.00287931524992018,
+      "corrected_pp": 3.2753151780904495,
+      "broken_pp": 2.6356379579560527,
+      "introduced_large_loss_pp": 1.4056395244874886,
+      "prevented_large_loss_pp": 2.767128325601302,
+      "corrected_effect_contribution": 0.0304799552763047,
+      "corrected_loss_contribution_pp": -0.510489932736528,
+      "broken_effect_contribution": -0.018083236260515993,
+      "broken_loss_contribution_pp": 0.2613249243078895,
+      "both_successful_effect_contribution": 0.010350235542636515,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.019867639308505033,
+      "both_unsuccessful_loss_contribution_pp": -1.112323792685175,
+      "both_successful_pp": 43.63829158102993,
+      "both_unsuccessful_pp": 50.45075528292357,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 276,
+        "broken": 219,
+        "both_successful": 3642,
+        "both_unsuccessful": 4194
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.1973201777495012,
+          1.4892114799660714
+        ],
+        "large_loss_difference_pp": [
+          -2.1803085649418374,
+          -0.6058437135546708
+        ],
+        "mean_effect_difference": [
+          -0.02691293108625174,
+          0.032414264100909126
+        ],
+        "corrected_pp": [
+          2.5590345111544917,
+          4.045496295378291
+        ],
+        "broken_pp": [
+          2.065535768119971,
+          3.2682070973483994
+        ],
+        "introduced_large_loss_pp": [
+          1.0037070279125562,
+          1.8423697050491468
+        ],
+        "prevented_large_loss_pp": [
+          2.05589973148179,
+          3.566114625592409
+        ],
+        "corrected_effect_contribution": [
+          0.022378347675658078,
+          0.03929449777793943
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.71514884767533,
+          -0.3202817945681933
+        ],
+        "broken_effect_contribution": [
+          -0.023015848879252333,
+          -0.013817990519123122
+        ],
+        "broken_loss_contribution_pp": [
+          0.14299795915534022,
+          0.3956176810166176
+        ],
+        "both_successful_effect_contribution": [
+          0.005859916322077712,
+          0.015282666240982179
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.04878819424376122,
+          0.006805386158035329
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.8819728808956226,
+          -0.3896471597588511
+        ],
+        "both_successful_pp": [
+          40.562455553794955,
+          46.7847844580766
+        ],
+        "both_unsuccessful_pp": [
+          47.485958872063755,
+          53.283858118572645
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": true,
+        "no_worse_mean_effect": true,
+        "all_pass": true,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "flow101",
+      "comparator": "categorical101",
+      "success_gain_pp": 0.177637291438677,
+      "large_loss_difference_pp": -0.743728466260363,
+      "mean_effect_difference": 0.010131466833363694,
+      "corrected_pp": 2.651731050292741,
+      "broken_pp": 2.474093758854064,
+      "introduced_large_loss_pp": 1.1545608277480162,
+      "prevented_large_loss_pp": 1.8982892940083795,
+      "corrected_effect_contribution": 0.016860711616603297,
+      "corrected_loss_contribution_pp": -0.2522606084365931,
+      "broken_effect_contribution": -0.01682307351452952,
+      "broken_loss_contribution_pp": 0.24986078138280726,
+      "both_successful_effect_contribution": 0.004427756237475655,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": 0.005666072493814265,
+      "both_unsuccessful_loss_contribution_pp": -0.7413286392065772,
+      "both_successful_pp": 44.26187570882763,
+      "both_unsuccessful_pp": 50.612299482025556,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 220,
+        "broken": 206,
+        "both_successful": 3698,
+        "both_unsuccessful": 4207
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.6188278701606666,
+          0.9714697792399137
+        ],
+        "large_loss_difference_pp": [
+          -1.5072734243471895,
+          -0.08153559843374023
+        ],
+        "mean_effect_difference": [
+          -0.004024043191187793,
+          0.025830073400634177
+        ],
+        "corrected_pp": [
+          2.0394126015750644,
+          3.3504908080513065
+        ],
+        "broken_pp": [
+          1.8813832493131806,
+          3.1008426388499024
+        ],
+        "introduced_large_loss_pp": [
+          0.7897861365648645,
+          1.5299560587396042
+        ],
+        "prevented_large_loss_pp": [
+          1.2776090874925197,
+          2.5945087540456253
+        ],
+        "corrected_effect_contribution": [
+          0.012118651540141172,
+          0.02194648643874294
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.38457236800785927,
+          -0.13250835697350297
+        ],
+        "broken_effect_contribution": [
+          -0.021537709149232778,
+          -0.012320164868988811
+        ],
+        "broken_loss_contribution_pp": [
+          0.12005195438257123,
+          0.39147041083761014
+        ],
+        "both_successful_effect_contribution": [
+          0.0006549077437253045,
+          0.008670074474322864
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.005950366889656979,
+          0.018441672274005477
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.4901799912503064,
+          -0.05913836991206959
+        ],
+        "both_successful_pp": [
+          41.23378128161879,
+          47.3794678300572
+        ],
+        "both_unsuccessful_pp": [
+          47.65023160842982,
+          53.48286919709972
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": true,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical101",
+      "comparator": "additive",
+      "success_gain_pp": 0.9554026168341234,
+      "large_loss_difference_pp": 5.346558909143077,
+      "mean_effect_difference": -0.1494486569216668,
+      "corrected_pp": 6.021085501520466,
+      "broken_pp": 5.0656828846863435,
+      "introduced_large_loss_pp": 7.7564806043699965,
+      "prevented_large_loss_pp": 2.40992169522692,
+      "corrected_effect_contribution": 0.051373966302061015,
+      "corrected_loss_contribution_pp": -0.79335329442925,
+      "broken_effect_contribution": -0.026563422277846124,
+      "broken_loss_contribution_pp": 0.4041878622950136,
+      "both_successful_effect_contribution": -0.007095454815423597,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.1671637461304581,
+      "both_unsuccessful_loss_contribution_pp": 5.735724341277313,
+      "both_successful_pp": 40.71488396616123,
+      "both_unsuccessful_pp": 48.19834764763196,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 506,
+        "broken": 421,
+        "both_successful": 3398,
+        "both_unsuccessful": 4006
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.5165370695361219,
+          2.31187557883923
+        ],
+        "large_loss_difference_pp": [
+          3.600824222151654,
+          7.192405817255708
+        ],
+        "mean_effect_difference": [
+          -0.18991487136852062,
+          -0.10938450992265869
+        ],
+        "corrected_pp": [
+          5.045425600041189,
+          7.04612799488431
+        ],
+        "broken_pp": [
+          4.085882516014826,
+          6.191044545764519
+        ],
+        "introduced_large_loss_pp": [
+          6.057116463281425,
+          9.491977856622212
+        ],
+        "prevented_large_loss_pp": [
+          1.8544562813398977,
+          3.036158132813649
+        ],
+        "corrected_effect_contribution": [
+          0.04093509574159776,
+          0.06332523488579038
+        ],
+        "corrected_loss_contribution_pp": [
+          -1.0752922048372489,
+          -0.5337356404287781
+        ],
+        "broken_effect_contribution": [
+          -0.03415932166773776,
+          -0.020106813536130235
+        ],
+        "broken_loss_contribution_pp": [
+          0.22620128473326495,
+          0.6310616181102375
+        ],
+        "both_successful_effect_contribution": [
+          -0.015138238948574911,
+          0.00046658887686743146
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.2064037760967037,
+          -0.12818508736168546
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          4.076051595517063,
+          7.505388011118776
+        ],
+        "both_successful_pp": [
+          37.48592798530149,
+          44.02597571588754
+        ],
+        "both_unsuccessful_pp": [
+          45.00700641805135,
+          51.07994369096883
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    },
+    {
+      "role": "test",
+      "model": "categorical101",
+      "comparator": "B101_epoch3",
+      "success_gain_pp": 0.4620399286957202,
+      "large_loss_difference_pp": -0.6177603348534502,
+      "mean_effect_difference": -0.007252151583443515,
+      "corrected_pp": 3.5921717716550354,
+      "broken_pp": 3.130131842959315,
+      "introduced_large_loss_pp": 1.6694211253000073,
+      "prevented_large_loss_pp": 2.2871814601534575,
+      "corrected_effect_contribution": 0.031072418271153347,
+      "corrected_loss_contribution_pp": -0.5101340355196442,
+      "broken_effect_contribution": -0.018769745318075272,
+      "broken_loss_contribution_pp": 0.2265781170805536,
+      "both_successful_effect_contribution": 0.005565371014824207,
+      "both_successful_loss_contribution_pp": 0.0,
+      "both_unsuccessful_effect_contribution": -0.025120195551345793,
+      "both_unsuccessful_loss_contribution_pp": -0.33420441641435955,
+      "both_successful_pp": 43.14379769602667,
+      "both_unsuccessful_pp": 50.133898689358986,
+      "panels": 8331,
+      "groups": 223,
+      "category_counts": {
+        "corrected": 302,
+        "broken": 259,
+        "both_successful": 3602,
+        "both_unsuccessful": 4168
+      },
+      "descriptive_intervals": {
+        "success_gain_pp": [
+          -0.4398682929552442,
+          1.3294274548118492
+        ],
+        "large_loss_difference_pp": [
+          -1.5029537105237527,
+          0.3074535335846745
+        ],
+        "mean_effect_difference": [
+          -0.034691477033218336,
+          0.01949284932410804
+        ],
+        "corrected_pp": [
+          2.927851006958036,
+          4.297559083955886
+        ],
+        "broken_pp": [
+          2.4063494682989104,
+          3.887950000963076
+        ],
+        "introduced_large_loss_pp": [
+          1.112071476716272,
+          2.3791018498054917
+        ],
+        "prevented_large_loss_pp": [
+          1.6909729896079144,
+          2.979669852799947
+        ],
+        "corrected_effect_contribution": [
+          0.023432612085445607,
+          0.03950649284106407
+        ],
+        "corrected_loss_contribution_pp": [
+          -0.7043825712174571,
+          -0.33312199870114056
+        ],
+        "broken_effect_contribution": [
+          -0.023740144342654385,
+          -0.014088194616800201
+        ],
+        "broken_loss_contribution_pp": [
+          0.13078292477041592,
+          0.3334493557962578
+        ],
+        "both_successful_effect_contribution": [
+          0.00047331738298526054,
+          0.011256430842930671
+        ],
+        "both_successful_loss_contribution_pp": [
+          0.0,
+          0.0
+        ],
+        "both_unsuccessful_effect_contribution": [
+          -0.05181550551332522,
+          -0.0009797661008467077
+        ],
+        "both_unsuccessful_loss_contribution_pp": [
+          -1.1603467204379683,
+          0.5656367495999791
+        ],
+        "both_successful_pp": [
+          40.12139412628974,
+          46.282033476595764
+        ],
+        "both_unsuccessful_pp": [
+          47.12421237676688,
+          52.95897567405742
+        ]
+      },
+      "independent_confirmation": false,
+      "gates": {
+        "comparable_success": true,
+        "fewer_large_losses": false,
+        "no_worse_mean_effect": false,
+        "all_pass": false,
+        "interpretation": "fixed engineering screen, not statistical equivalence or calibrated significance"
+      }
+    }
+  ],
+  "retrospective": true,
+  "all_seeds_reported": true,
+  "thresholds_unchanged": true,
+  "cpu_wall_seconds": 35.91982159484178
+}

@@ -1,0 +1,13 @@
+{
+  "state_update": "recompute_after_each_edit",
+  "previously_edited_sites": "remain_in_ctmc_state_space",
+  "real_data_primary_metric": "order_marginalized_conditional_edit_set_nll",
+  "real_data_secondary_metric": "canonical_order_conditional_edit_nll",
+  "ctmc_path_metric": "requires_observed_or_explicitly_scheduled_event_times",
+  "historical_event_order_observed": false,
+  "historical_event_times_observed": false,
+  "order_marginalization": {
+    "exact_through_events": 3,
+    "sampled_orders_above_threshold": 8
+  }
+}
