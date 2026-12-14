@@ -1,0 +1,94 @@
+{
+  "study": "Poelwijk2019 eqFP611 binary thirteen-site retrospective study",
+  "primary": "combined_enrichment",
+  "primary_definition": "sqrt((0.1715*(red/input)/red_parent_ratio)^2 + ((blue/input)/blue_parent_ratio)^2)",
+  "qualification": "primary >= training-only 75th percentile; numpy linear quantile; ties positive",
+  "eligibility": "input > 0; zero selected counts retained; no imputation",
+  "calibration": "two training parental references; no heldout fitted transformation",
+  "sensitivities": [
+    "published_processed_trial1",
+    "published_processed_trial2",
+    "count_derived_power044",
+    "input_count_at_least20_evaluation_only"
+  ],
+  "split": "SHA256(eqfp13-split-20261202:bits); 5734 train,1229 validation,1229 test before eligibility",
+  "parent_hash": "eqfp13-parent-20261202:",
+  "parent_cap": 256,
+  "source_eligibility": "all measured sources, genotype-only sample, no phenotype eligibility",
+  "n_sites": 13,
+  "site_counts": [
+    4,
+    7,
+    10,
+    13
+  ],
+  "mutable_masks": "all cyclic rotations, published order; full set once",
+  "budgets": [
+    2,
+    3,
+    4
+  ],
+  "arms": [
+    "flow",
+    "ar"
+  ],
+  "seeds": [
+    43,
+    71,
+    101
+  ],
+  "slots": 10,
+  "max_attempts": 1000,
+  "flow_horizon": "log(10000)",
+  "flow_event_cap": 128,
+  "proposal_policy": "unmodified full-policy stream followed by subset acceptance; first ten unique measured same-role endpoints",
+  "site_estimand": "availability sensitivity, not retraining by dimension",
+  "updates": 44460,
+  "batch_size": 512,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.01,
+  "gradient_clip": 1.0,
+  "precision": "bf16",
+  "checkpoint_every": 1000,
+  "cpu_threads": 2,
+  "model": "13 binary-site local adaptation of original matched 2-layer 128-width 4-head editor; frozen ESM2 35M features",
+  "feature_model": "facebook/esm2_t12_35M_UR50D",
+  "feature_revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "feature_shape": [
+    8192,
+    14,
+    480
+  ],
+  "feature_batch": 64,
+  "training_pair_quota": 8,
+  "pair_hash": "eqfp13-pair-20261202:",
+  "training_pairs": "all measured training sources; up to8 training targets per exact-distance and binaryclass; fixed ledger shared by arms/seeds",
+  "ranking_orders": [
+    1,
+    2,
+    3
+  ],
+  "ranking_alphas": [
+    1.0,
+    10.0,
+    100.0
+  ],
+  "supervision": [
+    "continuous_uniform",
+    "binary_uniform",
+    "binary_target_frequency_per_budget"
+  ],
+  "ranker_selection": "validation mean yield per ten slots per budget/site-count, masks averaged within parent; lexicographic tie break",
+  "residual_predictors": "uniform continuous order1/order2; alpha minimizing validation MSE, smaller alpha breaks ties",
+  "residual_bins": "ten validation quantile bins per residual/order/cell; duplicate edges removed; extremes extended to infinity",
+  "variant_plot": "signed qualifying-selection contribution per original ten-slot parent; bins sum to overall contrast",
+  "pool_plot": "mean absolute residual over all shared pool candidates against paired yield difference",
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 101,
+  "bootstrap_group": "first five published genotype bits; all source masks jointly resampled in32 genotype groups",
+  "uncertainty": "conditional paired source-group bootstrap; shared endpoints and seeds are not independent proteins",
+  "timing_repetitions": 5,
+  "primary_checkpoint": "final fixed-update checkpoint",
+  "published_transform_exponent": 0.44
+}

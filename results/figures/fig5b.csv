@@ -1,0 +1,10 @@
+bg,method,candidates,hits,mean_score,positive_added,positive_dropped
+Ss,profile,1495,8,0.45027674134,0,0
+Tm,profile,1498,8,0.47200227973000003,0,0
+Tt,profile,1485,6,-0.23327131941,0,0
+Ss,rate_profile,1495,10,0.6869917631300001,3,1
+Tm,rate_profile,1498,7,0.33554712541000004,2,3
+Tt,rate_profile,1485,3,-0.61014677885,1,4
+Ss,categorical_profile,1495,10,0.65276665391,2,0
+Tm,categorical_profile,1498,8,0.28920693441,4,4
+Tt,categorical_profile,1485,3,-0.61014677885,1,4

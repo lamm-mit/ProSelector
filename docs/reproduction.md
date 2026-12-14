@@ -1,5 +1,7 @@
 # Reproduction and data provenance
 
+For the primary GB1 sequence-update experiments, start with [the GB1 instructions](gb1.md). Dataset and method credits are consolidated in [data sources](data-sources.md). This page documents the supporting studies.
+
 ## Frozen results
 
 Run `python scripts/check_results.py` from the checkout. For IGPS it checks all 24 top-ten panels against the published-run counts, including hits added to or displaced from raw profile selection. For TrpB it averages groups equally, verifies training-independent test and validation summary counts against the archive, and recomputes test double-mutant precision as the ratio of the group-averaged double hits to group-averaged double selections. Seeds are 43, 71 and 101. This is a replay of saved experimental records.
@@ -32,7 +34,7 @@ Each training JSONL row contains family, group, operation, source residue, 20-el
 
 ## Supporting analyses and licensing
 
-GB1 and IRED include core model/loss code and archived metrics. The full original training runs and vendor caches remain in the research workspace. The MIT license applies to software; source publications and third-party model or data terms apply to their respective material.
+GB1 now includes a portable training/scoring runner and primary-result replay; see [GB1](gb1.md). IRED retains its core model/loss code and archived metrics. Fluorescent-protein code includes the binary-site editor, parity ridge fitting and evaluation kernels, with the frozen configuration and metrics. Its full feature preparation, training orchestration and proposal ledger are not included in this compact export. Original vendor caches remain external. The MIT license applies to software; source publications and third-party model or data terms apply to their respective material.
 
 ## Optional full-size inputs
 

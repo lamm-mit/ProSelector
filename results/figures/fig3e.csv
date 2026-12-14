@@ -1,0 +1,4 @@
+assay,cohort,edit_count,selection_fraction,endpoint,first,second,seed,contrast_kind,estimate,ci_low,ci_high,groups,units,uncertainty
+olson,varying_sources,1,0.0,large_loss,flow_pretrained_43/dynamic/ascending,measured_single_additive/endpoint/ascending,43,versus_low_order,0.063535766135153,0.045254059495997,0.082973985906266,223,8331,paired position-pair bootstrap
+olson,varying_sources,1,0.0,large_loss,flow_pretrained_71/dynamic/ascending,measured_single_additive/endpoint/ascending,71,versus_low_order,0.070431634674422,0.051048758922289,0.091179733626478,223,8331,paired position-pair bootstrap
+olson,varying_sources,1,0.0,large_loss,flow_pretrained_101/dynamic/ascending,measured_single_additive/endpoint/ascending,101,versus_low_order,0.059643192439965,0.04169120188198,0.079601813909037,223,8331,paired position-pair bootstrap

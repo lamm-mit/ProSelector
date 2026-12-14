@@ -1,0 +1,96 @@
+{
+  "best_rankers": [
+    {
+      "budget": 2,
+      "n_sites": 4,
+      "method": "o1_binary_target_frequency_b2_a1",
+      "validation_yield_per_ten": 0.4131610576923077
+    },
+    {
+      "budget": 2,
+      "n_sites": 7,
+      "method": "o2_binary_target_frequency_b2_a1",
+      "validation_yield_per_ten": 1.1012620192307692
+    },
+    {
+      "budget": 2,
+      "n_sites": 10,
+      "method": "o3_binary_target_frequency_b2_a1",
+      "validation_yield_per_ten": 2.0658052884615383
+    },
+    {
+      "budget": 2,
+      "n_sites": 13,
+      "method": "o3_binary_target_frequency_b2_a100",
+      "validation_yield_per_ten": 3.27734375
+    },
+    {
+      "budget": 3,
+      "n_sites": 4,
+      "method": "o1_binary_target_frequency_b3_a1",
+      "validation_yield_per_ten": 0.5618990384615384
+    },
+    {
+      "budget": 3,
+      "n_sites": 7,
+      "method": "o3_binary_target_frequency_b3_a1",
+      "validation_yield_per_ten": 2.421875
+    },
+    {
+      "budget": 3,
+      "n_sites": 10,
+      "method": "o3_binary_target_frequency_b3_a1",
+      "validation_yield_per_ten": 5.645132211538462
+    },
+    {
+      "budget": 3,
+      "n_sites": 13,
+      "method": "o3_binary_uniform_b0_a1",
+      "validation_yield_per_ten": 8.58203125
+    },
+    {
+      "budget": 4,
+      "n_sites": 4,
+      "method": "o1_binary_target_frequency_b4_a1",
+      "validation_yield_per_ten": 0.5970552884615384
+    },
+    {
+      "budget": 4,
+      "n_sites": 7,
+      "method": "o3_binary_target_frequency_b4_a10",
+      "validation_yield_per_ten": 3.6655649038461537
+    },
+    {
+      "budget": 4,
+      "n_sites": 10,
+      "method": "o3_binary_uniform_b0_a1",
+      "validation_yield_per_ten": 8.585336538461538
+    },
+    {
+      "budget": 4,
+      "n_sites": 13,
+      "method": "o3_binary_uniform_b0_a1",
+      "validation_yield_per_ten": 9.96484375
+    }
+  ],
+  "residual_predictors": [
+    {
+      "order": 1,
+      "method": "o1_continuous_uniform_b0_a1",
+      "score_column": 0,
+      "alpha": 1.0,
+      "validation_mse": 0.05647691396000718
+    },
+    {
+      "order": 2,
+      "method": "o2_continuous_uniform_b0_a1",
+      "score_column": 15,
+      "alpha": 1.0,
+      "validation_mse": 0.009931982138520435
+    }
+  ],
+  "selection_seal_sha256": "6b7fdefe5d2b4aeac1f2273c8cd605bda18c08c2f7c76d712b194dc391b97994",
+  "validation_metrics_sha256": "1d40581f0e5a0a8f927517af2ec32500c38067509a45feff969e5ff6aac96885",
+  "test_outcomes_used": false,
+  "sensitivity_comparators": "reuse primary validation choices; report all controls separately"
+}

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "unit_tests": {
+      "passed": 65,
+      "failed": 0
+    },
+    "gb1_primary_contrasts_and_intervals": 4032,
+    "gb1_archived_checkpoint_sampled_paths": 2,
+    "gb1_archived_checkpoint_max_absolute_score_error": 3.8064323448772086e-06,
+    "gb1_full_model_optimizer_smoke_steps": 1,
+    "igps_and_trpb_saved_result_replay": "passed",
+    "trpb_checkpoint_example": "passed",
+    "evaluation_cli_archived_parents": 36
+  },
+  "scope": "Portable software and frozen-result verification; full training experiments were not repeated. No manuscript or PDF is included.",
+  "software": {
+    "python": "3.10",
+    "transformers": "4.48.3",
+    "torch": "2.12.0.dev20260408+cu128",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "result_sha256": {
+    "results/gb1/primary_contrasts.csv.gz": "3540ac827c25894f9c382039f8e6ed1f95248b3ec265699dd329a8aed9807fa1",
+    "results/gb1/primary_parent_metrics.csv.gz": "62a680fd56f5b3df0efafb57216452671c3d38693d7d14c902fdf622e1de6aa4",
+    "results/gb1/supplementary_evidence.json": "7fdaafdaef72568521baefed29a1e46a9d6d76d8fae3510237a7d9909d3f3970"
+  }
+}

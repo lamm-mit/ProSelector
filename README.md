@@ -1,37 +1,35 @@
 # ProSelector
 
-ProSelector scores protein edits using family alignments and assay measurements. This repository accompanies *ProSelector: Protein Variant Selection with Homolog Profiles and Assay-Conditioned Edit Flows* by Fiona Y. Wang and Markus J. Buehler.
+Code accompanying **Sequence Updating Improves Variant Selection with an Assay-Conditioned Protein Editor**, by Fiona Y. Wang and Markus J. Buehler.
 
-[Reproduction and provenance](docs/reproduction.md)
+The primary experiment tests whether updating sequence context improves an editor's selection from measured GB1 candidates. Dynamic scoring and frozen-parent scoring use the same checkpoint, paths and legal-action masks. Their mean difference is 0.419 log10 binding-to-display enrichment units across three training seeds at parent-to-candidate distance 50. Direct endpoint predictors selected higher observed means; the controlled update benefit is a within-editor finding.
 
-| Component | Implementation | What it does |
-|---|---|---|
-| Evolutionary scorer | [Supervised heads](src/proselector/evolution/models.py) | Scores substitutions, insertions and deletions on an aligned protein family. Includes the original compact and contextual checkpoints. |
-| IGPS assay correction | [Fitting objectives](src/proselector/igps.py) | Learns a correction to homolog preferences on two orthologs and evaluates the third. Includes all three rotations, coefficients and selected variants. |
-| TrpB functional editor | [Network](src/proselector/trpb/model.py), [objectives](src/proselector/trpb/objectives.py), [sampler](src/proselector/trpb/sampling.py) | Compares substitution rate matching with autoregressive edit/stop on a four-site landscape. Includes final inference weights for both arms and all three seeds. |
-| Supporting assays | [GB1](src/proselector/gb1), [IRED](src/proselector/ired) | Model and loss implementations for the binding and enrichment studies, with their saved evaluation summaries. |
-
-## Data availability
-
-The designated repository for the analysis code, model checkpoints and derived results is [lamm-mit/ProSelector](https://github.com/lamm-mit/ProSelector). See [reproduction and provenance](docs/reproduction.md) for source data and the scope of the included artifacts.
-
-## Install and verify
-
-From the repository root, with Python 3.10 or later:
+## Install and check
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test]'
+python -m pip install -e '.[test,features]'
 python -m pytest -q
+python scripts/check_gb1.py
 python scripts/check_results.py
 python examples/trpb_readout.py
 ```
 
-The replay uses saved selections and group records and runs on CPU. The TrpB example loads seed 43 and a cached ESM-2 representation of parent AEAA to score its 76 legal first substitutions. Its scores describe the model's preferences under a qualifying growth request.
+The result checks run on CPU without downloading pretrained models. Model tests use a small random ESM architecture. Full GB1 retraining uses the pinned ESM-2 snapshot and the included 104,000 training edges.
 
-## Main retrospective results
+## Essential experiments
 
-IGPS homolog ranking selected 22 growth-positive substitutions in 30 slots across three orthologs. The assay-corrected rate model selected 20 and frozen ESM-2 selected 19. On TrpB, EditFlow exceeded matched AR by 1.4–1.7 percentage points among selected double mutants across the three seeds. Across ten available slots, group-weighted yield was 5.03–5.16 for EditFlow and 5.53 for direct pairwise ranking.
+| Experiment | Included materials | Instructions |
+|---|---|---|
+| GB1 sequence updating | Training runner, dynamic/frozen-parent/fixed-support scoring, categorical and direct endpoint controls, random-backbone controls, sparse ridge features, training edges and candidate pools | [GB1 reproduction](docs/gb1.md) |
+| Primary and sensitivity analyses | Parent-level metrics and bootstrap replay; local, path-order and library-composition summaries; main-figure coordinates | [Results](results/gb1), [figure data](results/figures) |
+| TrpB | Editor, losses, training and sampler, existing inference weights, group-level selections and attempt-budget results | [Reproduction](docs/reproduction.md) |
+| Fluorescent protein | Thirteen-site editor, parity-ridge and evaluation kernels, frozen protocol, selected comparator identities and metrics | [Protocol](configs/fluorescent.json), [results](results/fluorescent) |
+| Supporting studies | Existing evolutionary scorer, IGPS assay correction, IRED model and result summaries | [Reproduction](docs/reproduction.md) |
 
-Counts and precision use different denominators. The replay prints both for every TrpB seed. The experimental endpoints are archived growth measurements.
+The export omits large embedding caches, optimizer states, per-attempt traces and internal run logs. It preserves the original experiments' numeric results; full retraining was not repeated for the export. Supporting experiments retain the input requirements documented in the reproduction guide. GB1 checkpoints are regenerated with the training command, not bundled.
+
+## Data and citation
+
+Essential code, experiment configurations and derived data are deposited in this repository. Original measurement files remain with the source studies; see [data and method credits](docs/data-sources.md) and [export provenance](results/export_provenance.json). Please cite the accompanying manuscript and the relevant original datasets. [CITATION.cff](CITATION.cff) provides the software author information.

@@ -7,3 +7,9 @@ build/
 dist/
 local_data/
 outputs/
+# Manuscript materials are maintained separately from this code/data release.
+*.tex
+*.pdf
+*.bib
+manuscript/
+paper/

@@ -1,0 +1,67 @@
+{
+  "model": "facebook/esm2_t12_35M_UR50D",
+  "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "seeds": [
+    43,
+    71,
+    101
+  ],
+  "objectives": [
+    "flow",
+    "ar",
+    "pair",
+    "potential"
+  ],
+  "backbones": [
+    "pretrained",
+    "random"
+  ],
+  "excluded_combinations": [
+    "potential/random"
+  ],
+  "epochs": 3,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "training_edges": 104000,
+  "qualifies": "delta >= ln(1.2)",
+  "time": 0.5,
+  "edit_count": 50,
+  "selection_fraction": 0.1,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 101,
+  "fixed_cohort": [
+    "seq_1061",
+    "seq_1079",
+    "seq_1329",
+    "seq_1340",
+    "seq_1543",
+    "seq_1671",
+    "seq_1722",
+    "seq_1724",
+    "seq_1762",
+    "seq_1834",
+    "seq_1873",
+    "seq_1905",
+    "seq_328",
+    "seq_421",
+    "seq_537",
+    "seq_560",
+    "seq_659",
+    "seq_660",
+    "seq_738",
+    "seq_769",
+    "seq_817",
+    "seq_829",
+    "seq_990"
+  ],
+  "orders": [
+    "ascending",
+    "descending",
+    "perm1729",
+    "perm1730",
+    "perm1731",
+    "perm1732"
+  ]
+}
