@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="banner-title banner-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">ProSelector — protein selection through sequence updating</title>
   <desc id="banner-description">An abstract protein ribbon above a path of three amino-acid sequences. Highlighted residues illustrate successive local edits. This is a conceptual illustration, not a measured protein structure or experimental result.</desc>
   <defs>
@@ -22,24 +22,20 @@
 
   <!-- Named groups, live text, and editable paths; no embedded raster assets. -->
   <g id="background">
-    <rect width="1280" height="640" fill="url(#background-wash)"/>
-    <path d="M 710 0 C 614 180 751 245 678 421 C 636 521 667 588 706 640" fill="none" stroke="#dce8e1" stroke-width="1"/>
-    <circle cx="984" cy="267" r="188" fill="#e3efea" opacity="0.68"/>
-    <circle cx="984" cy="267" r="218" fill="none" stroke="#dbe8e1" stroke-width="1"/>
+    <rect width="1040" height="640" fill="url(#background-wash)"/>
+    <path d="M 530 0 C 434 180 571 245 498 421 C 456 521 487 588 526 640" fill="none" stroke="#dce8e1" stroke-width="1"/>
+    <circle cx="804" cy="267" r="188" fill="#e3efea" opacity="0.68"/>
+    <circle cx="804" cy="267" r="218" fill="none" stroke="#dbe8e1" stroke-width="1"/>
   </g>
 
   <g id="wordmark" font-family="DejaVu Sans, Arial, sans-serif">
-    <rect x="76" y="138" width="30" height="4" rx="2" fill="#238c83"/>
-    <text x="120" y="145" font-size="13" font-weight="700" letter-spacing="2.4" fill="#39736e">PROTEIN ENGINEERING</text>
-    <text x="70" y="257" font-size="82" font-weight="700" letter-spacing="-3.5" fill="#173b49">Pro<tspan fill="#16857f">Selector</tspan></text>
-    <text x="76" y="320" font-size="28" font-weight="400" fill="#35515b">Protein selection through</text>
-    <text x="76" y="360" font-size="28" font-weight="400" fill="#35515b">sequence updating</text>
-    <path d="M 76 493 H 126" stroke="#9bbab0" stroke-width="2"/>
-    <text x="76" y="532" font-size="16" letter-spacing="0.4" fill="#58736f">lamm-mit / ProSelector</text>
+    <text x="42" y="282" font-size="68" font-weight="700" letter-spacing="-3" fill="#173b49">Pro<tspan fill="#16857f">Selector</tspan></text>
+    <text x="48" y="342" font-size="24" font-weight="400" fill="#35515b">Protein selection through</text>
+    <text x="48" y="378" font-size="24" font-weight="400" fill="#35515b">sequence updating</text>
   </g>
 
   <!-- Stylized protein fold: beta ribbons, connecting loops, and a helix. -->
-  <g id="protein-ribbon" stroke-linejoin="round" stroke-linecap="round">
+  <g id="protein-ribbon" transform="translate(-180 0)" stroke-linejoin="round" stroke-linecap="round">
     <g id="connecting-loops" fill="none">
       <path d="M 850 318 C 803 334 802 269 820 220 C 837 169 834 112 896 113 C 936 114 933 164 922 190" stroke="#9dc7ba" stroke-width="9"/>
       <path d="M 921 305 C 932 353 970 371 1001 348 C 1021 333 1014 302 1042 294" stroke="#8dbbad" stroke-width="9"/>
@@ -65,7 +61,7 @@
   </g>
 
   <!-- Successive one-residue edits; amino-acid strings are illustrative. -->
-  <g id="mutation-path">
+  <g id="mutation-path" transform="translate(-180 0)">
     <path d="M 846 455 C 869 455 868 492 895 492 M 1006 492 C 1036 492 1038 455 1063 455" fill="none" stroke="#258d87" stroke-width="2.5" marker-end="url(#path-arrow)"/>
     <g id="sequence-start" transform="translate(735 430)">
       <rect width="111" height="50" rx="10" fill="#ffffff" stroke="#c8dbd2" stroke-width="1.5"/>
