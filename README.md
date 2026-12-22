@@ -1,5 +1,7 @@
 # ProSelector
 
+![ProSelector — protein selection through sequence updating. An abstract protein ribbon and successive amino-acid edits.](assets/proselector-banner.svg)
+
 Code and data for **Composing Local Mutation Preferences for Protein Selection through Sequence Updating**, by Fiona Y. Wang and Markus J. Buehler.
 
 The primary GB1 experiment asks whether updating the sequence supplied to a locally trained editor improves selection across extensive sequence changes. Dynamic and frozen-parent scoring share the checkpoint, candidate paths and action masks. The mean updating gain at 50 substitutions is 0.419 log10 binding-to-display enrichment units. Direct neural endpoint predictors select higher enrichment on average. Updating is a within-editor result, not evidence of overall model superiority.
