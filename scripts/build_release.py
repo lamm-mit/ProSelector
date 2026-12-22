@@ -63,7 +63,9 @@ def main():
             z.extractall(temp/'extracted')
         checkout = temp/'extracted'/prefix
         report_path = temp/'verification.json'
-        subprocess.run([str(args.python.resolve()), '-B', 'scripts/reproduce.py', '--report', str(report_path)],
+        # Preserve a virtual environment's interpreter symlink. Resolving it
+        # would silently select the base interpreter and its dependencies.
+        subprocess.run([str(args.python.absolute()), '-B', 'scripts/reproduce.py', '--report', str(report_path)],
                        cwd=checkout, check=True)
         report = json.loads(report_path.read_text())
         if report['status'] != 'passed':
