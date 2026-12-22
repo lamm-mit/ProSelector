@@ -9,10 +9,13 @@ are 43, 71 and 101. Expanded yeast-display outcomes are never training inputs.
 ## Check the reported results without training
 
 ```bash
+python scripts/reproduce.py --report outputs/reproduction.json
 python scripts/check_gb1.py
 ```
 
-This recomputes every released exact-distance-50, top-10% paired contrast,
+The first command reconstructs full36 selections from the compact score tensor,
+then checks order, library omission, reuse and combined-seed distance results.
+The second recomputes every released exact-distance-50, top-10% primary paired contrast,
 including difference-of-differences, from parent-level selected means. It checks
 point estimates and 95% intervals using 2,000 source-bootstrap draws with seed
 101 for the 36-parent and fixed 23-parent cohorts. These intervals are conditional
@@ -73,11 +76,20 @@ Candidate pools must have at least two members. Compare parents pairwise with
 display enrichment. Both replicate columns and their means are retained.
 
 The low-order feature construction and ridge solver are in `gb1/baselines.py`.
-`gb1/evaluation.py` and `gb1/statistics.py` also provide the local-panel selection,
-group bootstrap, regression and supported-crossing calculations. The local,
-path-order and library-composition sensitivity estimates are preserved in
-`results/gb1/supplementary_evidence.json`. This compact export does not include
-the original GPU scheduling system, every per-candidate score, local evaluation
-ledger, embedding cache, or new GB1 checkpoints. Retraining and numerical parity
-depend on hardware and numerical libraries; frozen-result checks are exact
-within floating-point tolerance.
+`gb1/evaluation.py` and `gb1/statistics.py` also provide local-panel selection,
+group bootstrap, regression and supported-crossing calculations. The current
+full36 order and library results are in `results/gb1/order`; local controls and
+the central combined-seed summaries are indexed in `results/figures/README.md`.
+
+`data/gb1/order_scores.npz` contains all primary full36 scores in a lossless
+6-model × 3-intervention × 6-order × 3,074-pair tensor. The stored source and
+candidate IDs define its last axis. The separate mean-score rule averages the
+six order scores before ranking. `order_pools.csv.gz` and `order_parents.csv`
+specify eligible pairs and the complete 36-parent set. The derived outcomes and
+library-omission membership are included for CPU reconstruction. The checker
+validates every selected identity before comparing means and intervals.
+
+This compact export excludes GPU job scheduling, the local decision ledger,
+embedding caches and GB1 checkpoints. Training and fresh-inference parity
+depend on hardware and numerical libraries. Saved-score reconstruction is
+checked within floating-point tolerance and requires no external model assets.

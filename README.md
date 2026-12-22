@@ -1,35 +1,46 @@
 # ProSelector
 
-Code accompanying **Sequence Updating Improves Variant Selection with an Assay-Conditioned Protein Editor**, by Fiona Y. Wang and Markus J. Buehler.
+Code and data for **Composing Local Mutation Preferences for Protein Selection through Sequence Updating**, by Fiona Y. Wang and Markus J. Buehler.
 
-The primary experiment tests whether updating sequence context improves an editor's selection from measured GB1 candidates. Dynamic scoring and frozen-parent scoring use the same checkpoint, paths and legal-action masks. Their mean difference is 0.419 log10 binding-to-display enrichment units across three training seeds at parent-to-candidate distance 50. Direct endpoint predictors selected higher observed means; the controlled update benefit is a within-editor finding.
+The primary GB1 experiment asks whether updating the sequence supplied to a locally trained editor improves selection across extensive sequence changes. Dynamic and frozen-parent scoring share the checkpoint, candidate paths and action masks. The mean updating gain at 50 substitutions is 0.419 log10 binding-to-display enrichment units. Direct neural endpoint predictors select higher enrichment on average. Updating is a within-editor result, not evidence of overall model superiority.
 
-## Install and check
+## Reproduce the results on CPU
+
+No model downloads or GPU are needed for this route. From the checkout or extracted release:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test,features]'
+python -m pip install -r requirements-reproduce.txt
+python scripts/reproduce.py --report outputs/reproduction.json
+```
+
+The checker reconstructs all 4,536 full36 top-10% selections from the saved scores and measured outcomes, verifies 420 paired contrasts and intervals, checks 2,090 library omissions and candidate reuse, and reproduces the combined-seed distance results. It also checks the earlier primary model comparisons and supporting TrpB/IGPS results. Bootstrap intervals condition on the shared measured library and fitted models. Training seeds are not independent assays.
+
+## Install the models and plot the central results
+
+```bash
+python -m pip install -e '.[test,features,plots]'
 python -m pytest -q
-python scripts/check_gb1.py
-python scripts/check_results.py
+python scripts/plot_results.py --output-dir outputs/figures
 python examples/trpb_readout.py
 ```
 
-The result checks run on CPU without downloading pretrained models. Model tests use a small random ESM architecture. Full GB1 retraining uses the pinned ESM-2 snapshot and the included 104,000 training edges.
+The plotting command recreates the central distance and full36 sensitivity figures. Numeric data for the other main and supplementary result panels are in [results/figures](results/figures/README.md). Model tests use small random ESM architectures. GB1 training and scoring instructions are in [docs/gb1.md](docs/gb1.md).
 
-## Essential experiments
+## Included materials
 
-| Experiment | Included materials | Instructions |
-|---|---|---|
-| GB1 sequence updating | Training runner, dynamic/frozen-parent/fixed-support scoring, categorical and direct endpoint controls, random-backbone controls, sparse ridge features, training edges and candidate pools | [GB1 reproduction](docs/gb1.md) |
-| Primary and sensitivity analyses | Parent-level metrics and bootstrap replay; local, path-order and library-composition summaries; main-figure coordinates | [Results](results/gb1), [figure data](results/figures) |
-| TrpB | Editor, losses, training and sampler, existing inference weights, group-level selections and attempt-budget results | [Reproduction](docs/reproduction.md) |
-| Fluorescent protein | Thirteen-site editor, parity-ridge and evaluation kernels, frozen protocol, selected comparator identities and metrics | [Protocol](configs/fluorescent.json), [results](results/fluorescent) |
-| Supporting studies | Existing evolutionary scorer, IGPS assay correction, IRED model and result summaries | [Reproduction](docs/reproduction.md) |
+| Material | Location |
+|---|---|
+| GB1 models, objectives, scoring interventions and statistics | [src/proselector/gb1](src/proselector/gb1), [protocol](docs/gb1.md) |
+| Training edges, candidate pools, outcomes and compact full36 scores | [data/gb1](data/gb1) |
+| Primary contrasts, distance, order and omission results | [results/gb1](results/gb1) |
+| CPU reconstruction and central plotting | [reproduce.py](scripts/reproduce.py), [plot_results.py](scripts/plot_results.py) |
+| TrpB, fluorescent-protein and secondary-study implementations | [Supporting-study guide](docs/reproduction.md) |
+| Source credits, scope and provenance | [Data sources](docs/data-sources.md), [release scope](docs/release.md), [export provenance](results/export_provenance.json) |
 
-The export omits large embedding caches, optimizer states, per-attempt traces and internal run logs. It preserves the original experiments' numeric results; full retraining was not repeated for the export. Supporting experiments retain the input requirements documented in the reproduction guide. GB1 checkpoints are regenerated with the training command, not bundled.
+The repository keeps the code, inputs and results needed for these claims. It excludes embedding caches, optimizer states, job logs, per-attempt traces, duplicate figure exports and manuscript files. Earlier repository snapshots remain in Git history. Raw source datasets and pretrained backbones retain their authors' terms.
 
-## Data and citation
+## Versioned release
 
-Essential code, experiment configurations and derived data are deposited in this repository. Original measurement files remain with the source studies; see [data and method credits](docs/data-sources.md) and [export provenance](results/export_provenance.json). Please cite the accompanying manuscript and the relevant original datasets. [CITATION.cff](CITATION.cff) provides the software author information.
+[v1.0.0](https://github.com/lamm-mit/ProSelector/releases/tag/v1.0.0) provides a code/data archive, SHA-256 checksums and an extracted-package verification report. The archive includes a manifest of every payload file. Its supported reproduction starts from saved scores and outcomes, not fresh model training or biological experiments. See [release details](docs/release.md) and [CITATION.cff](CITATION.cff).

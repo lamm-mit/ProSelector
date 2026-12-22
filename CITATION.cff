@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the accompanying ProSelector manuscript."
-title: "Sequence Updating Improves Variant Selection with an Assay-Conditioned Protein Editor"
+title: "ProSelector code and data for Composing Local Mutation Preferences for Protein Selection through Sequence Updating"
+version: "1.0.0"
+date-released: "2026-12-22"
 type: software
 authors:
   - family-names: Wang

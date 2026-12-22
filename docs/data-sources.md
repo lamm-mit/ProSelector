@@ -21,8 +21,16 @@ The implementations use PyTorch and Hugging Face Transformers; model weights
 are obtained from their original provider rather than redistributed here.
 
 `results/export_provenance.json` records source and export hashes for copied
-artifacts. Its source paths are relative provenance identifiers from the research
-workspace, not runtime dependencies. `results/figures` contains the numeric
-coordinates for the five main figures. These are plotted estimates, not raw
-independent biological observations. `results/gb1/primary_parent_metrics.csv.gz`
-contains the parent-level records used to recompute the primary uncertainty.
+artifacts. Its source paths are provenance identifiers from the research workspace,
+not runtime dependencies. `results/figures` indexes the current main and SI
+numeric coordinates. These are plotted estimates, not independent biological
+observations. `results/gb1/primary_parent_metrics.csv.gz` contains the parent-level
+records for the earlier primary model comparisons. The compact full36 scores,
+eligible pairs and derived outcomes support fresh selection and uncertainty
+reconstruction without model inference.
+
+The pinned RomeroLab source is distributed under GPL-3.0. Its license is retained
+in `LICENSES/RomeroLab-nn-extrapolation-GPL-3.0.txt` alongside the separately
+attributed derived measurements. The ESM MIT notice is retained in
+`LICENSES/ESM-MIT.txt`; pretrained backbone assets are obtained from the original
+provider. The project's MIT license does not replace third-party terms.

@@ -34,7 +34,7 @@ Each training JSONL row contains family, group, operation, source residue, 20-el
 
 ## Supporting analyses and licensing
 
-GB1 now includes a portable training/scoring runner and primary-result replay; see [GB1](gb1.md). IRED retains its core model/loss code and archived metrics. Fluorescent-protein code includes the binary-site editor, parity ridge fitting and evaluation kernels, with the frozen configuration and metrics. Its full feature preparation, training orchestration and proposal ledger are not included in this compact export. Original vendor caches remain external. The MIT license applies to software; source publications and third-party model or data terms apply to their respective material.
+GB1 includes a portable training/scoring runner and saved-score reconstruction; see [GB1](gb1.md). IRED retains its core model/loss code and the compact model summary in `results/ired/summary.csv`, including unfavorable results. Fluorescent-protein code includes the binary-site editor, parity ridge fitting and evaluation kernels, with the frozen configuration and metrics. Its full feature preparation, training orchestration and proposal ledger are not included in this compact export. Original vendor caches remain external. The MIT license applies to software; source publications and third-party model or data terms apply to their respective material.
 
 ## Optional full-size inputs
 
