@@ -6,7 +6,6 @@ from pathlib import Path
 import pytest
 import torch
 
-from proselector.evolution import ContextualEvolutionaryScorer, EvolutionaryScorer
 from proselector.trpb.model import Editor
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,10 +24,3 @@ def test_trpb_export(arm, seed):
     editor = Editor(arm)
     editor.load_state_dict(saved["model"], strict=True)
     assert sum(x.numel() for x in editor.parameters()) == 532437
-
-
-def test_archived_evolutionary_models_load():
-    model = EvolutionaryScorer.load(ROOT / "weights/evolution.pt")
-    assert sum(x.numel() for x in model.parameters()) == 30303
-    contextual = ContextualEvolutionaryScorer.load(ROOT / "weights/evolution_contextual.pt")
-    assert contextual.context_dim == 1280

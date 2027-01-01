@@ -4,17 +4,7 @@ For the primary GB1 sequence-update experiments, start with [the GB1 instruction
 
 ## Frozen results
 
-Run `python scripts/check_results.py` from the checkout. For IGPS it checks all 24 top-ten panels against the published-run counts, including hits added to or displaced from raw profile selection. For TrpB it averages groups equally, verifies training-independent test and validation summary counts against the archive, and recomputes test double-mutant precision as the ratio of the group-averaged double hits to group-averaged double selections. Seeds are 43, 71 and 101. This is a replay of saved experimental records.
-
-## IGPS
-
-The source is the [three-ortholog growth study](https://doi.org/10.1038/ncomms14614) and its [pinned data repository](https://github.com/yvehchan/TIM_EMPIRIC/tree/273091a4a257ed51dfd529709138396a18fa49ac). The scoring inputs are background, position, parental and replacement residues, ESM-2 masked log odds, homolog log-frequency ratio and growth coefficient. The source and construct checks and fixed objective are described in [the protocol](igps-protocol.md). The archived input table has 4,478 eligible substitutions. The derived measurement table is held in the research workspace and is not included in this checkout. With that table available at local_data/igps_candidates.csv, run the full CPU refit with:
-
-```bash
-OPENBLAS_NUM_THREADS=1 python scripts/refit_igps.py local_data/igps_candidates.csv
-```
-
-The scorer fits with training labels only. Test fitness is removed before scoring. Frozen fitted coefficients, selected rows and the aggregate comparison are in results/igps.
+Run `python scripts/check_results.py` from the checkout. For TrpB it averages groups equally, verifies training-independent test and validation summary counts against the archive, and recomputes test double-mutant precision as the ratio of the group-averaged double hits to group-averaged double selections. Seeds are 43, 71 and 101. This is a replay of saved experimental records.
 
 ## TrpB
 
@@ -22,29 +12,13 @@ The [four-site growth landscape](https://doi.org/10.1073/pnas.2400439121) suppli
 
 The matched models have 532,437 parameters each. The publication run used final epoch 10, after 44,460 updates on 2,276,329 pairs per epoch. The original intermediate-state draw, both losses, learning-rate schedule, optimizer update and final sampler are in src/proselector/trpb. The weights directory contains the final model tensors with experiment and export SHA-256 digests. The exports omit optimizer state. The complete 768 MB embedding cache, raw assays, per-attempt traces and GPU orchestration are external to this portable package. The CPU replay and the worked checkpoint example do not require them.
 
-## Evolutionary scorer
+## Fluorescent protein
 
-The compact checkpoint and optional contextual checkpoint preserve their original serialized format. The Python namespace is proselector.evolution. The five proselector-* commands provide data preparation, reference training, evaluation, sampling and trajectory scoring. Run the commands with --help for their arguments. A synthetic single-event input is provided:
+[Figure 5D](../results/figures/figure_5/) summarizes the 13-site comparison. The [results](../results/fluorescent/) include validation choices and measured selection metrics. The [implementation](../src/proselector/fluorescent/) and [configuration](../configs/fluorescent.json) accompany these tables. Full feature preparation, training orchestration and proposal records are outside this package.
 
-```bash
-proselector-sample weights/evolution.pt examples/profile.json --seed 7
-```
+## Optional TrpB inputs
 
-Each training JSONL row contains family, group, operation, source residue, 20-element msa_profile, time, event and target. Supply family-disjoint train, validation and test arrays in split.json. Use supervised event and replacement losses for these heads. The trained TrpB rate model is a separate component. [Frozen evolutionary estimates](../results/evolution/claims.json) preserve strict-profile and reconstructed-branch results. Rebuilding the evolutionary benchmark from trees requires the original PANDIT alignments and reconstructed inputs.
-
-## Supporting analyses and licensing
-
-GB1 includes a portable training/scoring runner and saved-score reconstruction; see [GB1](gb1.md). IRED retains its core model/loss code and the compact model summary in `results/ired/summary.csv`, including unfavorable results. Fluorescent-protein code includes the binary-site editor, parity ridge fitting and evaluation kernels, with the frozen configuration and metrics. Its full feature preparation, training orchestration and proposal ledger are not included in this compact export. Original vendor caches remain external. The MIT license applies to software; source publications and third-party model or data terms apply to their respective material.
-
-## Optional full-size inputs
-
-The original TrpB cache and training-pair ledger, and the prepared IGPS source files, are held in the research workspace and are not included in this checkout. Expected input hashes are in configs. With the IGPS input filenames listed in configs/igps_inputs.json and the pinned ESM-2 snapshot, rebuild features with:
-
-```bash
-python -m pip install -e '.[features]'
-python scripts/prepare_igps.py local_data/igps_sources /path/to/esm2_t12_35M_UR50D/snapshot outputs/igps_candidates.csv
-python scripts/refit_igps.py outputs/igps_candidates.csv
-```
+The original feature cache and training pairs are external. See [input hashes](../configs/trpb_inputs.json).
 
 To rerun a single fixed TrpB fit on CUDA, use the archived inputs and an unused output path:
 

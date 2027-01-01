@@ -51,7 +51,7 @@ def main():
         runpy.run_path(str(ROOT/'scripts/check_gb1.py'), run_name='__main__')
         runpy.run_path(str(ROOT/'scripts/check_results.py'), run_name='__main__')
     result['primary_seed_contrasts'] = 4032
-    result['igps_and_trpb_saved_result_checks'] = 'passed'
+    result['trpb_saved_result_checks'] = 'passed'
     result['seconds'] = time.monotonic()-start
     result['scope'] = ('Full36 selection from saved scores and measurements; conditional paired-parent bootstrap; '
                        'distance reconstruction from saved parent outcomes; supporting result checks. '

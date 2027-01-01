@@ -6,23 +6,6 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1] / 'results'
 
 
-def igps():
-    selected = pd.read_csv(ROOT / 'igps/selected.csv')
-    reference = pd.read_csv(ROOT / 'igps/summary.csv').set_index(['bg', 'method'])
-    for (bg, method), rows in selected.groupby(['bg', 'method']):
-        raw = selected.query('bg == @bg and method == "profile"')
-        def hits(data):
-            return set(data.loc[data.fitness > 0, ['pos', 'aa']].itertuples(index=False, name=None))
-        chosen, baseline = hits(rows), hits(raw)
-        assert len(rows.drop_duplicates(['pos', 'aa'])) == len(rows) == 10
-        recorded = reference.loc[(bg, method)]
-        assert (len(chosen), len(chosen - baseline), len(baseline - chosen)) == (
-            recorded.hits, recorded.positive_added, recorded.positive_dropped)
-    assert selected.groupby(['bg', 'method']).ngroups == len(reference) == 24
-    print('IGPS positive-growth choices per 30 slots')
-    print(reference.groupby('method').hits.sum().to_string())
-
-
 def trpb():
     records = pd.read_csv(ROOT / 'trpb/groups.csv')
     key = ['role', 'method']
@@ -52,5 +35,4 @@ def trpb():
 
 
 if __name__ == '__main__':
-    igps()
     trpb()

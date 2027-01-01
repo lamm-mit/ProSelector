@@ -6,6 +6,8 @@ the same binary improvement labels (`delta >= ln(1.2)`), three epochs, batch siz
 64, AdamW learning rate 1e-4, weight decay 0.01 and gradient clipping at 1. Seeds
 are 43, 71 and 101. Expanded yeast-display outcomes are never training inputs.
 
+The 36 scored parents form a coverage-based subset of the 1,904 designs. All designs were eligible at 50 substitutions. We selected parents to cover distance and site-mask combinations and included the first two designs in sequence-hash order at each observed distance from wild type. We chose 50 after inspecting distances 1–55 because it was the largest distance retaining the entire scoring cohort. The bootstrap conditions on this cohort and does not adjust for that choice.
+
 ## Check the reported results without training
 
 ```bash

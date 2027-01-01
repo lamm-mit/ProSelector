@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- Aligned the package with the revised manuscript covering GB1, TrpB and fluorescent protein. Removed unrelated studies and their command line tools, checkpoints and verification steps. The original release remains available at v1.0.0.
+
 ## 1.0.0 — 2026-12-22
 
 - Added losslessly packed scores, measured outcomes and CPU reconstruction for all 36 parents, six edit orders and the mean-score rule.

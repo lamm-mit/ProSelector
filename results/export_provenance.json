@@ -1,5 +1,5 @@
 {
-  "description": "Essential ProSelector v1.0.0 code/data exports for the December 22 paper revision. Source paths are provenance identifiers, not runtime dependencies.",
+  "description": "Source and export hashes for the retained manuscript data and code. Source paths identify provenance only.",
   "files": [
     {
       "file": "src/proselector/gb1/adaptation.py",
@@ -54,13 +54,6 @@
       "source": "experiments/fluorescent_protein_epistasis/eval_core.py",
       "source_sha256": "d88289b8c013d7b9b860275d93982f39cdd9e15f77627499b8c3cb551a3b2ec7",
       "sha256": "d88289b8c013d7b9b860275d93982f39cdd9e15f77627499b8c3cb551a3b2ec7"
-    },
-    {
-      "file": "results/ired/summary.csv",
-      "source": "previous repository results/supporting/ired_auxiliary.json",
-      "source_sha256": "8a7dbfcd63753ef86c08ce47a731fbd93cb2b02f57d317a8b0ba702d44d0eb0c",
-      "sha256": "6cffdd1ec943f70bd598449678bbf793c4e156de1ea8ac14cd2a82febff285f5",
-      "rows": 15
     },
     {
       "file": "data/gb1/order_pools.csv.gz",

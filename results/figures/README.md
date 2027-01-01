@@ -1,6 +1,6 @@
 # Current figure data
 
-These tables correspond to the December 22 manuscript's essential result panels. They replace the earlier figure numbering and redundant exploratory exports.
+These tables support the main and supplementary figures in the revised manuscript.
 
 | Figure | Numeric data |
 |---|---|
@@ -16,7 +16,7 @@ These tables correspond to the December 22 manuscript's essential result panels.
 | S6 | `../gb1/order/contrasts.csv` and `parent_contrasts.csv.gz`: separate-seed full36 orders and gains |
 | S7 | `figure_3/library_omissions.csv` and `s7/candidate_reuse.csv` |
 
-S1 is an architecture diagram and has no numeric result table. The three SI tables are supported by the primary GB1 contrasts, TrpB attempt results and IGPS summary in the neighboring result folders. IRED's essential negative-control results are in `../ired/summary.csv`.
+S1 is an architecture diagram and has no numeric result table. The two supplementary tables report the [GB1 contrasts](../gb1/) and [TrpB attempt results](../trpb/).
 
 Figure 2 intervals resample parents after averaging the three fixed seeds within each parent. The fixed-cohort band adjusts over ten distances, not across all endpoints or analyses. Figure 3A intervals use the same paired-seed convention. Figure 3C ranges, local-curve shading and other min/max summaries describe training-seed variation, not confidence intervals. Averages of selected outcomes are not an ensemble reranking rule.
 

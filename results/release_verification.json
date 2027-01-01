@@ -1,8 +1,9 @@
 {
   "status": "passed",
+  "version": "1.0.0",
   "python": "3.13.2",
   "integrity": {
-    "exported_files": 73
+    "exported_files": 72
   },
   "order": {
     "score_values": 331992,
@@ -26,24 +27,22 @@
     "paired_distance_changes": 1
   },
   "primary_seed_contrasts": 4032,
-  "igps_and_trpb_saved_result_checks": "passed",
-  "seconds": 5.973063236102462,
-  "scope": "Current local software/result verification. The separately generated release asset report certifies extraction of the committed archive. No retraining or fresh full-model inference was performed.",
-  "version": "1.0.0",
+  "trpb_saved_result_checks": "passed",
+  "seconds": 6.171965885907412,
+  "scope": "Full36 selection from saved scores and measurements; conditional paired-parent bootstrap; distance reconstruction from saved parent outcomes; supporting result checks. No neural retraining, fresh inference or independent assay replication.",
   "checks": {
-    "unit_tests_passed": 68,
+    "unit_tests_passed": 42,
     "unit_tests_failed": 0,
     "isolated_numpy_pandas_cpu_reproduction": "passed",
-    "central_figure_rendering": "passed",
-    "trpb_checkpoint_example": "passed"
+    "central_figure_rendering": "passed"
   },
   "model_test_environment": {
     "numpy": "2.2.6",
     "pandas": "2.3.3",
-    "torch": "2.11.0+cu128",
+    "torch": "2.12.0.dev20260408+cu128",
     "transformers": "4.48.3",
-    "pytest": "9.0.2",
-    "matplotlib": "3.10.8"
+    "pytest": "9.1.1",
+    "matplotlib": "3.10.9"
   },
   "result_sha256": {
     "data/gb1/order_scores.npz": "60fd14ac8ed0e431a071a643cee211cf3cd60af78305b69537f1e63cd74f79f7",
