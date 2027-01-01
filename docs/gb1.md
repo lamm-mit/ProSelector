@@ -8,6 +8,18 @@ are 43, 71 and 101. Expanded yeast-display outcomes are never training inputs.
 
 The 36 scored parents form a coverage-based subset of the 1,904 designs. All designs were eligible at 50 substitutions. We selected parents to cover distance and site-mask combinations and included the first two designs in sequence-hash order at each observed distance from wild type. We chose 50 after inspecting distances 1–55 because it was the largest distance retaining the entire scoring cohort. The bootstrap conditions on this cohort and does not adjust for that choice.
 
+## Trained Flow checkpoints
+
+The current main branch includes the three epoch-three Flow checkpoints used for the manuscript. From a Git checkout with Git LFS installed, run
+
+```bash
+git lfs pull --include="weights/gb1/*.pt"
+```
+
+The files are `weights/gb1/flow_43.pt`, `flow_71.pt` and `flow_101.pt` (about 13 MB each). Each contains the original trainable parameters and reference buffers after 4,875 updates. The runner loads the frozen ESM-2 backbone separately. The [provenance file](../weights/gb1/provenance.json) gives SHA-256 hashes for the original training checkpoints and the inference exports. Optimizer and random generator states are omitted.
+
+To use a trained model, skip the training command below and substitute the desired checkpoint for `outputs/flow43.pt` in the scoring commands. CPU replay of saved results does not require these weights.
+
 ## Check the reported results without training
 
 ```bash
@@ -92,6 +104,6 @@ library-omission membership are included for CPU reconstruction. The checker
 validates every selected identity before comparing means and intervals.
 
 This compact export excludes GPU job scheduling, the local decision ledger,
-embedding caches and GB1 checkpoints. Training and fresh-inference parity
+embedding caches and GB1 control checkpoints. Training and fresh-inference parity
 depend on hardware and numerical libraries. Saved-score reconstruction is
 checked within floating-point tolerance and requires no external model assets.

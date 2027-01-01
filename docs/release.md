@@ -16,7 +16,7 @@ The plotting command recreates Figures 2 and 3 from the verified numeric tables.
 
 ## Boundaries
 
-This package does not rerun neural training, fresh neural inference, biological assays or all secondary-study upstream processing. GB1 training/scoring code and training edges are included, but the six GB1 checkpoints and external ESM-2 backbone are not bundled. Existing compact TrpB checkpoints remain available for their documented examples. Supporting-study input requirements are described in [reproduction.md](reproduction.md).
+This package does not rerun neural training, fresh neural inference, biological assays or all secondary-study upstream processing. The current checkout includes three trained GB1 Flow checkpoints through Git LFS. The archived v1.0.0 package predates this addition. The frozen ESM-2 backbone and GB1 control checkpoints remain external. Existing compact TrpB checkpoints remain available for their documented examples. Supporting-study input requirements are described in [reproduction.md](reproduction.md).
 
 The three training seeds remain paired within each parent bootstrap. Intervals are conditional on the measured library, including reused candidates. Library omissions are influence checks, not independent validation libraries. The full36 presentation does not divide parents into historical subgroups.
 

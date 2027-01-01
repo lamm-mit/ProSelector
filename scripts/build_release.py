@@ -37,6 +37,10 @@ def main():
         path = ROOT/name
         if path.is_symlink() or not path.resolve().is_relative_to(ROOT):
             raise ValueError(f'Unexpected archive path: {name}')
+        if name.match('weights/gb1/*.pt'):
+            with path.open('rb') as stream:
+                if stream.read(42).startswith(b'version https://git-lfs.github.com/spec/'):
+                    raise ValueError(f'Run git lfs pull before packaging {name}')
         entries[name.as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
     manifest = {'version': args.version, 'commit': commit, 'files': entries,
                 'scope': 'Essential code/data and saved-score reproduction; excludes manuscript and external pretrained backbone.'}

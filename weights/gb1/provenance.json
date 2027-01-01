@@ -1,0 +1,32 @@
+{
+  "flow_43": {
+    "file_sha256": "a7eb48b8f4878f3e0ad48a49f53b6744b6e1d0f41119c2388ca003ecab7809c7",
+    "source_file": "B43_epoch3.pt",
+    "source_sha256": "79932b5af45103e2dbb84c0cae93d52d105ed42e7aadf056202300c1e6c57ed2",
+    "seed": 43,
+    "epoch": 3,
+    "updates": 4875,
+    "backbone": "facebook/esm2_t12_35M_UR50D",
+    "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8"
+  },
+  "flow_71": {
+    "file_sha256": "3976257f77f3f0658871d9170938dd1d98c81e0e8c5494be2be8edaabb155b68",
+    "source_file": "B71_epoch3.pt",
+    "source_sha256": "f30036219e052b83d6de66398ee72fb2b4d211c64a4d7ff3835631119a703369",
+    "seed": 71,
+    "epoch": 3,
+    "updates": 4875,
+    "backbone": "facebook/esm2_t12_35M_UR50D",
+    "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8"
+  },
+  "flow_101": {
+    "file_sha256": "e068af0ac6d7c00af29e88614595d5fa54ee523d7dbc924d774271f326cc9a30",
+    "source_file": "B101_epoch3.pt",
+    "source_sha256": "4b79cd875a613e96204f65779616908a08f44b2dc9b42462a8f375fd17e96001",
+    "seed": 101,
+    "epoch": 3,
+    "updates": 4875,
+    "backbone": "facebook/esm2_t12_35M_UR50D",
+    "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8"
+  }
+}

@@ -35,6 +35,7 @@ The plotting command recreates the central distance and full36 sensitivity figur
 | Material | Location |
 |---|---|
 | GB1 models, objectives, scoring interventions and statistics | [src/proselector/gb1](src/proselector/gb1), [protocol](docs/gb1.md) |
+| Trained GB1 Flow checkpoints (seeds 43, 71 and 101) | [Weights](weights/gb1) via Git LFS, [download instructions](docs/gb1.md#trained-flow-checkpoints) |
 | Training edges, candidate pools, outcomes and compact full36 scores | [data/gb1](data/gb1) |
 | Primary contrasts, distance, order and omission results | [results/gb1](results/gb1) |
 | CPU reconstruction and central plotting | [reproduce.py](scripts/reproduce.py), [plot_results.py](scripts/plot_results.py) |
